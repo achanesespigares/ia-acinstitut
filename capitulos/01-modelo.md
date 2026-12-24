@@ -116,7 +116,7 @@ Que dos cosas vayan juntas basta para **predecir**. Para **explicar**, no.
 
 Son lo mismo, con más mandos.
 
-| | La recta | El modelo del capítulo 11 | Un asistente |
+| | La recta | El modelo del *Quijote* | Un asistente |
 |---|---|---|---|
 | Entrada | Una aleta | Un trozo de texto | Tu pregunta y todo lo anterior |
 | Predicción | Una masa | La letra siguiente | El siguiente trozo de palabra |

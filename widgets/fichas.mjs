@@ -1,0 +1,43 @@
+// fichas.mjs · Unir la pareja que más sale, una y otra vez (capítulo 6 · libro de IA · AC Institut)
+// Las uniones no están escogidas a mano: las aprende modelo/fichas.py contando en el Quijote (datos/fichas.json).
+// Directiva: {"modo":"une","texto":"…"}         de una en una, y el lector dice cuál será la siguiente
+//            {"modo":"mando","texto":"…"}       un mando con cuántas uniones, y el texto del lector
+//            {"modo":"real","archivo":"datos/repartos.json"}     cortes grabados de un repartidor de verdad
+import { esc, md, lee, trae, carga, marco, es, mando, limpia, ver, PROY } from "./base.mjs";
+const CSS = `.fi-t{ display:flex; flex-wrap:wrap; gap:6px 4px; padding:14px 12px; min-height:9.5em; align-content:flex-start; } .fi-t span{ display:grid; justify-items:center; gap:2px; } .fi-t b{ font:600 16px/1 var(--mono); padding:7px 6px; background:var(--fondo); border-radius:5px; white-space:pre; } .fi-t span:nth-child(even) b{ background:#E9DDE0; } .fi-t b i{ font-style:normal; color:var(--filete); font-weight:400; } .fi-t em{ font:500 11.5px/1 var(--mono); color:var(--banda); font-style:normal; } .fi-t .va b{ background:var(--acento); color:#fff; } .fi-t .va b i{ color:#fff; opacity:.7; }
+.fi-ini label{ flex:1 1 230px; font:600 13.5px/1.3 var(--titulo); display:grid; gap:4px; } .fi-ini input{ font:400 16px/1.3 var(--mono); padding:9px 11px; border:1.5px solid var(--tinta); border-radius:6px; width:100%; color:var(--tinta); background:#fff; } .fi-ini .mv-b{ align-self:end; } .fi-ent{ font:500 17px/1.6 var(--mono); padding:4px 0; }`;
+const LETRA = "A-Za-zÁÉÍÓÚÜÑáéíóúüñ", TROZOS = new RegExp(" ?[" + LETRA + "]+| ?[^\\s" + LETRA + "]+|\\s", "g"), junta = (a, b) => a + "\u0000" + b;
+export function repartidor(D) {
+  const orden = new Map(D.uniones.map(([a, b], i) => [junta(a, b), i])), num = new Map([...D.abc].map((c, i) => [c, i])); D.uniones.forEach(([a, b], i) => { if (!num.has(a + b)) num.set(a + b, D.abc.length + i); });
+  return { num, corta(t, k) { const r = []; for (const z of t.match(TROZOS) || []) { let w = [...z]; for (;;) { let m = Infinity, j = -1; for (let i = 0; i + 1 < w.length; i++) { const o = orden.get(junta(w[i], w[i + 1])); if (o < k && o < m) { m = o; j = i; } } if (j < 0) break; const [a, b] = D.uniones[m], n = []; for (let i = 0; i < w.length; i++) if (w[i] === a && w[i + 1] === b) { n.push(a + b); i++; } else n.push(w[i]); w = n; } r.push(...w); } return r; } };
+}
+const chapa = (t, n, va) => '<span class="' + (va ? "va" : "") + '"><b>' + [...t].map(c => c === " " ? "<i>␣</i>" : c === "\n" ? "<i>¶</i>" : esc(c)).join("") + "</b><em>" + n + "</em></span>";
+const cod = s => "`" + ver(s) + "`";
+function une(D, C, el) {
+  const R = repartidor(D), letras = D.abc.length, T = limpia(D.abc, C.texto, 220); let k = 0, pred = false, pide = false, dicho = null;
+  const q = marco(el, C, CSS, '<div class="mv-fila"><button type="button" class="mv-b prim fi-s"></button><button type="button" class="mv-b fi-v">Volver al principio</button><button type="button" class="mv-b fi-p" aria-pressed="false">Predicción</button>' + PROY + '<span class="mv-cuenta"></span></div><p class="mv-narr" aria-live="polite"></p><div class="mv-opc" hidden></div><div class="mv-caja"><div class="mv-barra vino"><span>El texto, en piezas</span><span class="fi-n"></span></div><div class="fi-t"></div><div class="mv-datos"></div></div>');
+  function ve() {
+    const w = R.corta(T, k), u = k && D.uniones[k - 1]; q(".fi-t").innerHTML = w.map(t => chapa(t, R.num.get(t), u && t === u[0] + u[1])).join(""); q(".fi-n").textContent = w.length + " piezas"; q(".mv-cuenta").textContent = k + (k === 1 ? " unión" : " uniones"); q(".fi-s").textContent = "Unir ▶"; q(".fi-s").disabled = pide || k >= 30; q(".fi-v").disabled = !k;
+    q(".mv-datos").innerHTML = "<span>Piezas distintas <b>" + es(letras + k) + '</b></span><span>El libro entero, en piezas <b class="vino">' + es(D.largos[k]) + "</b></span>";
+    const o = q(".mv-opc"); o.hidden = !pide; if (pide) o.innerHTML = [0, 1, 2, 3].map(i => D.uniones[k + i]).filter(Boolean).sort((a, b) => a[0] + a[1] < b[0] + b[1] ? -1 : 1).map(x => '<button type="button" class="mv-b" data-u="' + esc(x[0] + x[1]) + '"><code>' + esc(ver(x[0])) + "</code> + <code>" + esc(ver(x[1])) + "</code></button>").join("");
+    q(".mv-narr").innerHTML = md(pide ? "**Dilo tú.** ¿Qué pareja sale más veces ahora en todo el libro?" : !k ? C.nota : (dicho === null ? "" : dicho ? "**Sí.** " : "**No era esa.** ") + "La pareja que más sale es " + cod(u[0]) + " + " + cod(u[1]) + ": **" + es(u[2]) + " veces**. Desde ahora " + cod(u[0] + u[1]) + " es una pieza, la número " + (letras + k - 1) + "." + (k >= 30 ? " Y así, miles de veces." : ""));
+  }
+  const sigue = v => { dicho = v; k++; pide = false; ve(); };
+  q(".fi-s").addEventListener("click", () => { if (pred) { pide = true; dicho = null; ve(); } else sigue(null); }); q(".mv-opc").addEventListener("click", e => { const b = e.target.closest("[data-u]"); if (b) { const u = D.uniones[k]; sigue(b.dataset.u === u[0] + u[1]); } });
+  q(".fi-v").addEventListener("click", () => { k = 0; pide = false; dicho = null; ve(); }); q(".fi-p").addEventListener("click", e => { pred = !pred; e.currentTarget.setAttribute("aria-pressed", String(pred)); if (!pred) pide = false; ve(); }); ve();
+}
+function conMando(D, C, el) {
+  const R = repartidor(D), KS = [0, 10, 50, 100, 200, 500, 1000, 2000, 4000]; let j = C.empieza ?? 0, T = limpia(D.abc, C.texto, 160), toque = false;
+  const q = marco(el, C, CSS, '<div class="mv-mandos">' + mando("k", "Uniones", 0, KS.length - 1, 1, j) + '</div><div class="mv-fila">' + PROY + '</div><p class="mv-narr" aria-live="polite"></p><div class="mv-caja"><div class="mv-barra vino"><span>El texto, en fichas</span><span class="fi-n"></span></div><div class="fi-t"></div><div class="mv-datos"></div></div><form class="mv-fila fi-ini"><label>Escribe tú algo<input type="text" maxlength="160" autocomplete="off" spellcheck="false"></label><button class="mv-b">Cortarlo</button></form>');
+  function ve() {
+    const k = KS[j], w = R.corta(T, k), n = [...T].length; q('[data-s="k"]').textContent = es(k); q(".fi-t").innerHTML = w.map(t => chapa(t, R.num.get(t))).join(""); q(".fi-n").textContent = n + " letras → " + w.length + " fichas";
+    q(".mv-datos").innerHTML = "<span>Fichas distintas <b>" + es(D.abc.length + k) + '</b></span><span>El libro entero <b class="vino">' + es(D.largos[k]) + "</b> fichas</span><span>Letras por ficha <b>" + es(D.letras / D.largos[k], 1) + "</b></span>";
+    q(".mv-narr").innerHTML = md(!toque ? C.nota : !k ? "Sin uniones, una ficha es una letra." : k < 200 ? "Ya hay sílabas y palabritas: las que más salen." : k < 2000 ? "Lo corriente va entero. Lo raro, a trozos." : "Casi cada palabra corriente es una ficha. Las raras siguen partidas, pero **siguen cabiendo**."); }
+  q("[data-m]").addEventListener("input", e => { j = +e.target.value; toque = true; ve(); }); q("form").addEventListener("submit", e => { e.preventDefault(); const v = limpia(D.abc, q("form input").value, 160); if (v.trim()) { T = v; toque = true; ve(); } }); ve();
+}
+function real(D, C, el) {
+  let i = 0, visto = false; const q = marco(el, C, CSS, '<div class="mv-opc" role="group" aria-label="Ejemplos">' + D.cortes.map((c, n) => '<button type="button" class="mv-b" data-i="' + n + '">' + esc(c.nombre || c.texto) + "</button>").join("") + '</div><p class="fi-ent"></p><div class="mv-fila"><button type="button" class="mv-b prim fi-s">Cortar</button>' + PROY + '</div><p class="mv-narr" aria-live="polite"></p><div class="mv-caja"><div class="mv-barra"><span>Lo que le llega al modelo</span><span class="fi-n"></span></div><div class="fi-t"></div></div>');
+  function ve() { const c = D.cortes[i], n = c.fichas.length; el.querySelectorAll("[data-i]").forEach(b => b.setAttribute("aria-pressed", String(+b.dataset.i === i))); q(".fi-ent").textContent = c.texto; q(".fi-s").disabled = visto; q(".fi-n").textContent = visto ? n + (n === 1 ? " ficha" : " fichas") : "¿?"; q(".fi-t").innerHTML = visto ? c.fichas.map(f => chapa(f[1], es(f[0]).replace(/\./g, ""))).join("") : ""; q(".mv-narr").innerHTML = md(visto ? (C.dice || {})[c.texto] || "" : i || C.nota === undefined ? "¿En cuántas la cortará?" : C.nota); }
+  q(".mv-opc").addEventListener("click", e => { const b = e.target.closest("[data-i]"); if (b) { i = +b.dataset.i; visto = false; ve(); } }); q(".fi-s").addEventListener("click", () => { visto = true; ve(); }); ve();
+}
+export default { render({ model, el }) { const C = lee(model, ["modo", "texto", "empieza", "archivo", "dice"]); carga(el, trae(C.archivo || "datos/fichas.json"), D => ({ une, mando: conMando, real })[C.modo](D, C, el)); } };

@@ -2,7 +2,10 @@
 """Entrena el modelo del libro: letra a letra, con el Quijote, y sin tarjeta gráfica.
 
     pip install torch
-    python3 modelo/entrena.py            (guarda modelo/quijote.pt y modelo/entrenamiento.json)
+    python3 modelo/entrena.py                      (guarda modelo/quijote.pt y modelo/entrenamiento.json)
+    python3 modelo/entrena.py 500                  (solo 500 pasos: unos minutos)
+    python3 modelo/entrena.py 2000 mi_texto.txt    (con otro texto; guarda modelo/mi_texto.pt)
+    python3 modelo/escribe.py "Sancho miró a su amo y"
 
 Es un transformer pequeño. Se explica pieza a pieza en los capítulos 8, 9 y 10.
 """
@@ -12,12 +15,13 @@ import torch, torch.nn as nn, torch.nn.functional as F
 AQUI = pathlib.Path(__file__).resolve().parent
 CONTEXTO, ANCHO, CABEZAS, CAPAS, OLVIDO = 256, 192, 6, 4, 0.15     # OLVIDO: qué parte se apaga al azar mientras aprende
 PASOS, LOTE, RITMO = int(sys.argv[1]) if len(sys.argv) > 1 else 5000, 16, 2e-3
+TEXTO = pathlib.Path(sys.argv[2]) if len(sys.argv) > 2 else AQUI.parent / "textos/quijote.txt"
 
 
 def lee_texto():
     """El Quijote desde la tasa hasta el «Vale», con cada párrafo en una sola línea."""
-    t = (AQUI.parent / "textos/quijote.txt").read_text("utf-8")
-    t = t[t.index("TASA"):].removesuffix("\n").removesuffix("Fin").rstrip()
+    t = TEXTO.read_text("utf-8"); t = t[max(0, t.find("TASA")):] if TEXTO.stem == "quijote" else t
+    t = t.removesuffix("\n").removesuffix("Fin").rstrip()
     t = "\n".join(re.sub(r"\s+", " ", p).strip() for p in re.split(r"\n\s*\n", t) if p.strip())
     t = re.sub(r"\n— ", "\n—", t).replace("''", '"')
     raros = {c for c in set(t) if t.count(c) < 10}
@@ -57,7 +61,8 @@ class Modelo(nn.Module):
         return s.final(s.norma(x))                                              # una nota para cada letra posible
 
 
-def main():
+def main(copias=None):
+    """Con «copias» (una carpeta), guarda ahí el modelo en cada medida y no toca el del libro: es lo que usan etapas.py y tamanos.py."""
     torch.manual_seed(7)
     texto = lee_texto(); abc = sorted(set(texto)); num = {c: i for i, c in enumerate(abc)}
     datos = torch.tensor([num[c] for c in texto]); corte = int(len(datos) * .95)
@@ -88,8 +93,10 @@ def main():
         nn.utils.clip_grad_norm_(m.parameters(), 1); opt.step()
         if p in (100, 300, 1000) or p % 500 == 0 or p == PASOS:
             historia.append(dict(paso=p, aprende=mide(aprende), guarda=mide(guarda))); print(historia[-1], round(time.time() - t0), "s", flush=True)
-            torch.save(dict(pesos=m.state_dict(), abc=abc), AQUI / "quijote.pt")
-    (AQUI / "entrenamiento.json").write_text(json.dumps(dict(parametros=n, letras=len(texto), distintas=len(abc), segundos=round(time.time() - t0), historia=historia), ensure_ascii=False, indent=1))
+            torch.save(dict(pesos=m.state_dict(), abc=abc), copias / f"{p}.pt" if copias else AQUI / f"{TEXTO.stem}.pt")
+    cuenta = dict(parametros=n, letras=len(texto), distintas=len(abc), segundos=round(time.time() - t0), historia=historia)
+    if copias or TEXTO.stem != "quijote": return cuenta
+    (AQUI / "entrenamiento.json").write_text(json.dumps(cuenta, ensure_ascii=False, indent=1))
 
 
 if __name__ == "__main__": main()

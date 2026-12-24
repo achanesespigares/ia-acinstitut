@@ -18,7 +18,7 @@ Entre lo uno y lo otro no hay ningún salto. Es la misma idea cada vez más gran
 Dentro de estas páginas hay modelos de verdad. No son dibujos ni vídeos: se entrenan o responden aquí, en tu navegador.
 
 ```{anywidget} ../widgets/letras.mjs
-{"principio":"En un lugar de la","titulo":"Un modelo, funcionando","etiqueta":"Prueba","idea":"No hace falta que lo entiendas todavía: es del capítulo 11. Pulsa «Sortear» o «Escribir 120» y mira.",
+{"principio":"En un lugar de la","titulo":"Un modelo, funcionando","etiqueta":"Prueba","idea":"No hace falta que lo entiendas todavía: es el que montamos en la parte II. Pulsa «Sortear» o «Escribir 120» y mira.",
 "nota":"Cada barra es una letra que podría venir ahora, con lo probable que le parece al modelo.","controles":["principio"]}
 ```
 

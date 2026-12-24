@@ -1,0 +1,19 @@
+// flechas.mjs · Dos cosas con dos números cada una: cuánto se parecen (capítulo 7 · libro de IA · AC Institut)
+// Directiva: {"ejes":["Dulce","Salado"],"cosas":{"miel":[5,0],"galleta":[4,3]},"elige":["miel","galleta"],"tope":[8,6],"titulo":"…","idea":"…","nota":"…"}
+import { esc, md, lee, marco, es, plano, PROY } from "./base.mjs";
+const CSS = `.fl-o{ display:grid; gap:8px; } .fl-o p{ font:600 13.5px/1.3 var(--titulo); margin-bottom:-2px; } .fl-c{ padding:12px; font:500 15px/2 var(--mono); } .fl-c b{ color:var(--acento); font-size:18px; } .fl-c span{ display:block; } .fl-c i{ font:400 13.5px/1.4 var(--texto); color:var(--banda); font-style:normal; display:block; }`;
+export const largo = v => Math.hypot(...v), punto = (a, b) => a.reduce((s, x, i) => s + x * b[i], 0);
+function monta(C, el) {
+  const N = Object.keys(C.cosas); let [a, b] = C.elige, toque = false;
+  const fila = z => '<div class="mv-opc" role="group">' + N.map(n => '<button type="button" class="mv-b" data-' + z + '="' + esc(n) + '">' + esc(n) + "</button>").join("") + "</div>";
+  const q = marco(el, C, CSS, '<div class="fl-o"><p>Una</p>' + fila("a") + "<p>Otra</p>" + fila("b") + '</div><div class="mv-fila">' + PROY + '</div><p class="mv-narr" aria-live="polite"></p><div class="mv-dos"><div class="mv-caja"><div class="mv-barra"><span>Dos números, una flecha</span></div><div class="mv-plano"></div></div><div class="mv-caja"><div class="mv-barra vino"><span>La cuenta</span></div><div class="fl-c"></div></div></div>');
+  const R = plano(q(".mv-plano"), { alto: w => Math.min(360, w * .8), x: [-.25, C.tope[0] + 1], y: [-.25, C.tope[1] + 1], ex: Array.from({ length: C.tope[0] + 1 }, (_, i) => i), ey: Array.from({ length: C.tope[1] + 1 }, (_, i) => i), nx: C.ejes[0], ny: C.ejes[1], dice: () => a + " y " + b + ", dos flechas que salen del cero.",
+    dibuja: ({ x, y }) => [[b, "#111", 5], [a, "#7A1F36", 4]].map(([n, c, g]) => { const [u, v] = C.cosas[n], X = x(u), Y = y(v), t = Math.atan2(Y - y(0), X - x(0)), p = d => (X - 13 * Math.cos(t + d)) + " " + (Y - 13 * Math.sin(t + d)); return '<line x1="' + x(0) + '" y1="' + y(0) + '" x2="' + (X - 8 * Math.cos(t)) + '" y2="' + (Y - 8 * Math.sin(t)) + '" stroke="' + c + '" stroke-width="' + g + '"/><path d="M' + X + " " + Y + "L" + p(.45) + "L" + p(-.45) + 'Z" fill="' + c + '"/><text x="' + (X + (u > C.tope[0] - 1 ? -4 : 6)) + '" y="' + (Y - 9) + '" text-anchor="' + (u > C.tope[0] - 1 ? "end" : "start") + '" style="font:700 14px Montserrat,Arial" fill="' + c + '">' + esc(n) + "</text>"; }).join("") });
+  function ve() {
+    const A = C.cosas[a], B = C.cosas[b], p = punto(A, B), la = largo(A), lb = largo(B), s = p / la / lb; el.querySelectorAll("[data-a]").forEach(z => z.setAttribute("aria-pressed", String(z.dataset.a === a))); el.querySelectorAll("[data-b]").forEach(z => z.setAttribute("aria-pressed", String(z.dataset.b === b)));
+    q(".fl-c").innerHTML = "<i>Multiplicar cada número por el suyo, y sumar</i><span>" + A.map((x, i) => x + "×" + B[i]).join(" + ") + " = " + p + "</span><i>El largo de cada flecha</i><span>" + es(la) + " y " + es(lb) + "</span><i>Dividir por los dos largos</i><span>" + p + " ÷ " + la * lb + " = <b>" + es(s, 2) + "</b></span>";
+    q(".mv-narr").innerHTML = md(!toque ? C.nota : a === b ? "Una cosa consigo misma: **1**, el máximo." : s > .999 ? "**1.** Una flecha es más larga, pero apuntan al mismo sitio: saben a lo mismo." : s > .9 ? "Casi la misma dirección: se parecen mucho." : s > .3 ? "Se parecen en parte." : "**0.** Forman un ángulo recto: no tienen nada que ver."); R.pinta();
+  }
+  el.addEventListener("click", e => { const z = e.target.closest("[data-a],[data-b]"); if (!z) return; if (z.dataset.a) a = z.dataset.a; else b = z.dataset.b; toque = true; ve(); }); ve();
+}
+export default { render({ model, el }) { monta(lee(model, ["ejes", "cosas", "elige", "tope"]), el); } };

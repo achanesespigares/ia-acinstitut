@@ -67,8 +67,8 @@ shutil.rmtree(SAL / "datos", ignore_errors=True)
 for c in ("widgets", "datos"): shutil.copytree(RAIZ / c, SAL / c, dirs_exist_ok=True)
 (SAL / "index.html").write_text(f'''<!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>IA · parte I</title>
-<meta name="claude:search" content="Parte I de un libro de IA en español: qué es un modelo, una recta que aprende, una neurona, una red y por qué memorizar no es aprender. Los modelos se entrenan dentro del navegador con datos reales. Incluye el capítulo sobre cómo se elige la siguiente letra.">
+<title>IA · partes I y II</title>
+<meta name="claude:search" content="Partes I y II de un libro de IA en español: de una recta que aprende a un transformer entrenado con el Quijote. Fichas, vectores, atención, cómo se entrena y cómo se elige la siguiente letra. Los modelos funcionan dentro del navegador, con datos reales.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css"><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.js"></script>
 <style>
 @import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Arimo:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap");
@@ -96,7 +96,7 @@ li{{margin:.35em 0}}footer{{display:flex;justify-content:space-between;gap:20px;
 @media(max-width:860px){{main{{display:block}}header button{{display:block}}.pil{{display:none}}header{{padding:8px 14px;gap:10px}}header svg{{height:28px}}header strong{{margin-right:auto;font-size:16px;line-height:1.2}}nav{{display:none;position:static;max-height:none}}nav.on{{display:block}}nav a{{padding:11px 8px}}}}
 @media (prefers-reduced-motion:reduce){{*{{transition:none!important;animation:none!important}}}}
 </style></head><body>
-<header>{logo}<strong>IA</strong><span class="pil">Parte I</span><button>Capítulos</button></header>
+<header>{logo}<strong>IA</strong><span class="pil">Partes I y II</span><button>Capítulos</button></header>
 <main><nav aria-label="Capítulos">{"".join(nav)}</nav><div>{"".join(arts)}</div></main>
 <script type="module">
 {" ".join(f'import {w} from "./widgets/{w}.mjs";' for w in WS)}

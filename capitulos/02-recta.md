@@ -127,7 +127,7 @@ Para notar la cuesta hemos mirado los 342 pingüinos en cada paso. Con el *Quijo
 
 La solución es sencilla: en cada paso se mira **un puñado al azar**, y se nota la cuesta con ellos. Es menos exacta. A veces apunta un poco mal, pero da para muchos más pasos en el mismo tiempo, y los fallos se compensan.
 
-El modelo del capítulo 11 ha dado 5.000 pasos, mirando dieciséis trozos de texto en cada uno.
+El modelo del *Quijote*, en el capítulo 10, da 5.000 pasos, mirando dieciséis trozos de texto en cada uno.
 
 ::::{div}
 :class: afondo

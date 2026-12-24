@@ -1,0 +1,286 @@
+[
+ {
+  "ancho": 24,
+  "parametros": 38763,
+  "historia": [
+   {
+    "paso": 0,
+    "aprende": 4.3297,
+    "guarda": 4.3298
+   },
+   {
+    "paso": 100,
+    "aprende": 3.0758,
+    "guarda": 3.0969
+   },
+   {
+    "paso": 300,
+    "aprende": 2.293,
+    "guarda": 2.3162
+   },
+   {
+    "paso": 500,
+    "aprende": 2.2312,
+    "guarda": 2.2548
+   },
+   {
+    "paso": 1000,
+    "aprende": 2.1762,
+    "guarda": 2.1918
+   },
+   {
+    "paso": 1500,
+    "aprende": 2.09,
+    "guarda": 2.103
+   },
+   {
+    "paso": 2000,
+    "aprende": 2.0003,
+    "guarda": 2.013
+   },
+   {
+    "paso": 2500,
+    "aprende": 1.9461,
+    "guarda": 1.9536
+   },
+   {
+    "paso": 3000,
+    "aprende": 1.9155,
+    "guarda": 1.9219
+   },
+   {
+    "paso": 3500,
+    "aprende": 1.8905,
+    "guarda": 1.8967
+   },
+   {
+    "paso": 4000,
+    "aprende": 1.8764,
+    "guarda": 1.8835
+   },
+   {
+    "paso": 4500,
+    "aprende": 1.8675,
+    "guarda": 1.8753
+   },
+   {
+    "paso": 5000,
+    "aprende": 1.864,
+    "guarda": 1.8719
+   }
+  ]
+ },
+ {
+  "ancho": 48,
+  "parametros": 132747,
+  "historia": [
+   {
+    "paso": 0,
+    "aprende": 4.3283,
+    "guarda": 4.3273
+   },
+   {
+    "paso": 100,
+    "aprende": 2.6294,
+    "guarda": 2.6594
+   },
+   {
+    "paso": 300,
+    "aprende": 2.2504,
+    "guarda": 2.2718
+   },
+   {
+    "paso": 500,
+    "aprende": 2.2116,
+    "guarda": 2.2322
+   },
+   {
+    "paso": 1000,
+    "aprende": 2.0201,
+    "guarda": 2.0327
+   },
+   {
+    "paso": 1500,
+    "aprende": 1.8382,
+    "guarda": 1.8457
+   },
+   {
+    "paso": 2000,
+    "aprende": 1.7389,
+    "guarda": 1.7508
+   },
+   {
+    "paso": 2500,
+    "aprende": 1.6777,
+    "guarda": 1.69
+   },
+   {
+    "paso": 3000,
+    "aprende": 1.636,
+    "guarda": 1.6501
+   },
+   {
+    "paso": 3500,
+    "aprende": 1.6102,
+    "guarda": 1.6237
+   },
+   {
+    "paso": 4000,
+    "aprende": 1.5946,
+    "guarda": 1.6085
+   },
+   {
+    "paso": 4500,
+    "aprende": 1.5808,
+    "guarda": 1.5959
+   },
+   {
+    "paso": 5000,
+    "aprende": 1.5751,
+    "guarda": 1.5915
+   }
+  ]
+ },
+ {
+  "ancho": 96,
+  "parametros": 486603,
+  "historia": [
+   {
+    "paso": 0,
+    "aprende": 4.4198,
+    "guarda": 4.4186
+   },
+   {
+    "paso": 100,
+    "aprende": 2.358,
+    "guarda": 2.3885
+   },
+   {
+    "paso": 300,
+    "aprende": 2.2277,
+    "guarda": 2.2494
+   },
+   {
+    "paso": 500,
+    "aprende": 2.1558,
+    "guarda": 2.1684
+   },
+   {
+    "paso": 1000,
+    "aprende": 1.8423,
+    "guarda": 1.8522
+   },
+   {
+    "paso": 1500,
+    "aprende": 1.6519,
+    "guarda": 1.6649
+   },
+   {
+    "paso": 2000,
+    "aprende": 1.5516,
+    "guarda": 1.5716
+   },
+   {
+    "paso": 2500,
+    "aprende": 1.4881,
+    "guarda": 1.5063
+   },
+   {
+    "paso": 3000,
+    "aprende": 1.4455,
+    "guarda": 1.466
+   },
+   {
+    "paso": 3500,
+    "aprende": 1.4102,
+    "guarda": 1.4344
+   },
+   {
+    "paso": 4000,
+    "aprende": 1.3909,
+    "guarda": 1.4163
+   },
+   {
+    "paso": 4500,
+    "aprende": 1.3716,
+    "guarda": 1.3973
+   },
+   {
+    "paso": 5000,
+    "aprende": 1.3677,
+    "guarda": 1.3937
+   }
+  ]
+ },
+ {
+  "ancho": 192,
+  "parametros": 1857867,
+  "historia": [
+   {
+    "paso": 0,
+    "aprende": 4.3625,
+    "guarda": 4.3568
+   },
+   {
+    "paso": 100,
+    "aprende": 2.2809,
+    "guarda": 2.2995
+   },
+   {
+    "paso": 300,
+    "aprende": 2.2198,
+    "guarda": 2.2389
+   },
+   {
+    "paso": 500,
+    "aprende": 2.0548,
+    "guarda": 2.0681
+   },
+   {
+    "paso": 1000,
+    "aprende": 1.5821,
+    "guarda": 1.6096
+   },
+   {
+    "paso": 1500,
+    "aprende": 1.4173,
+    "guarda": 1.4479
+   },
+   {
+    "paso": 2000,
+    "aprende": 1.3242,
+    "guarda": 1.3585
+   },
+   {
+    "paso": 2500,
+    "aprende": 1.263,
+    "guarda": 1.302
+   },
+   {
+    "paso": 3000,
+    "aprende": 1.2203,
+    "guarda": 1.2675
+   },
+   {
+    "paso": 3500,
+    "aprende": 1.1897,
+    "guarda": 1.2402
+   },
+   {
+    "paso": 4000,
+    "aprende": 1.1675,
+    "guarda": 1.2208
+   },
+   {
+    "paso": 4500,
+    "aprende": 1.1546,
+    "guarda": 1.2101
+   },
+   {
+    "paso": 5000,
+    "aprende": 1.147,
+    "guarda": 1.2037
+   }
+  ]
+ }
+]

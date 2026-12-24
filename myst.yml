@@ -31,6 +31,11 @@ project:
         - file: capitulos/05-memorizar.md
     - title: Parte II · Un modelo de lenguaje
       children:
+        - file: capitulos/06-fichas.md
+        - file: capitulos/07-vectores.md
+        - file: capitulos/08-atencion.md
+        - file: capitulos/09-transformer.md
+        - file: capitulos/10-entrenar.md
         - file: capitulos/11-elegir.md
 site:
   template: book-theme

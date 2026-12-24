@@ -1,4 +1,4 @@
-// base.mjs · Lo que comparten los visualizadores de la parte I (libro de IA · AC Institut): el estilo, los textos y los ejes.
+// base.mjs · Lo que comparten los visualizadores (libro de IA · AC Institut): el estilo, los textos y los ejes.
 // MyST solo copia los visualizadores que se citan en los capítulos: este lo copia .github/workflows/publicar.yml.
 export const ESTILOS = `
 .mv{ --acento:#7A1F36; --suave:#F6F0EE; --oscuro:#5A1628; --banda:#666; --filete:#9A9A9A; --fila:#D4D4D4; --fondo:#F4F4F4; --sub:#333; --tinta:#111; --verde:#1E6B52; --verdef:#E3F1EB; --rosa:#F1DFE3;
@@ -22,7 +22,7 @@ export const ESTILOS = `
 @media (prefers-reduced-motion:reduce){ .mv *{ transition:none !important; animation:none !important; } }
 `;
 export const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-export const md = t => String(t).split("`").map((s, i) => i % 2 ? "<code>" + esc(s).replace(/\*/g, "&#42;") + "</code>" : esc(s)).join("").replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
+export const md = t => String(t).split("`").map((s, i) => i % 2 ? "<code>" + esc(s).replace(/\*/g, "&#42;") + "</code>" : esc(s)).join("").replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/\*([^*\s][^*]*)\*/g, "<em>$1</em>");
 const DATOS = new Map();
 export async function trae(f) { if (!DATOS.has(f)) DATOS.set(f, fetch(new URL("../" + f, import.meta.url)).then(r => { if (!r.ok) throw new Error(f + ": " + r.status); return r.json(); })); try { return await DATOS.get(f); } catch (e) { DATOS.delete(f); throw e; } }
 export function lee(model, nombres) { return Object.fromEntries([...nombres, "titulo", "etiqueta", "idea", "nota"].map(n => [n, model.get(n)])); }
@@ -38,6 +38,10 @@ export const es = (x, d = 0) => (Math.abs(x) < .5 * 10 ** -d ? 0 : x).toLocaleSt
 export const sigma = z => 1 / (1 + Math.exp(-z)), acota = (x, a, b) => Math.max(a, Math.min(b, x));
 export const PROY = '<button type="button" class="mv-b mv-proy" title="Pantalla completa, para clase">Proyectar</button>';
 export const mando = (id, nombre, a, b, paso, v) => '<label>' + esc(nombre) + '<output data-s="' + id + '"></output><input type="range" data-m="' + id + '" min="' + a + '" max="' + b + '" step="' + paso + '" value="' + v + '"></label>';
+// Lo que el modelo no conoce: se le quita la tilde o, si no, se deja fuera. «abc» son las letras que conoce
+export const limpia = (abc, t, tope = 90) => { const S = new Set(abc); return [...String(t).normalize("NFC")].map(c => S.has(c) ? c : (c = c.normalize("NFD")[0], S.has(c) ? c : "")).join("").slice(0, tope); };
+export const ESPACIO = { " ": "␣", "\n": "¶" }, NOMBRE = { " ": "el espacio", "\n": "el párrafo nuevo" };
+export const ver = s => [...s].map(c => ESPACIO[c] || c).join(""), pct = (p, d = 0) => p > 0 && p < .5 * 10 ** (-d - 2) ? "<\u00a0" + es(10 ** -d, d) + "\u00a0%" : es(p * 100, d) + "\u00a0%";
 // Unos ejes que se redibujan al ancho que haya. dibuja({ x, y, w, h, X, Y }) devuelve el SVG de dentro; ref.pinta() lo repite
 export function plano(caja, { alto = 300, x: X, y: Y, nx, ny, ex, ey, fx = es, fy = es, dibuja, dice }) {
   const M = { i: ny ? 58 : 44, d: 12, a: 12, b: 42 }; let W = 0;

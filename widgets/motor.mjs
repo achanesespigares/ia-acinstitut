@@ -1,6 +1,9 @@
 // motor.mjs · El modelo del libro, funcionando en el navegador (libro de IA · AC Institut)
 // Son las mismas cuentas que modelo/entrena.py, letra a letra. No se envía nada a ningún sitio: el modelo baja una vez y piensa aquí.
 //   const M = await trae();  const c = M.cinta();  for (const l of "En un lug") notas = c.lee(M.num[l]);
+// Para mirarlo por dentro (capítulos 8 y 9):  M.cinta({ mira: true })  deja en c.mirada[bloque][cabeza] cuánto ha mirado a cada letra;
+//   M.cinta({ capas: true })  deja en c.dicen lo que diría si parase al entrar o tras cada bloque;
+//   M.cinta({ apaga: ["1.6", "mirar2", "pensar4", "lugar"] })  trabaja sin esas piezas (cabeza 6 del bloque 1, mirar del bloque 2…).
 const AQUI = import.meta.url; let PROMESA = null;
 export function trae(base = new URL("../datos/modelo/", AQUI)) {
   return PROMESA ||= (async () => {
@@ -19,29 +22,40 @@ export function abre(J, B) {
   const lineal = (n, x, sal) => { const w = P[n + ".weight"], b = P[n + ".bias"], c = x.length; for (let i = 0, k = 0; i < sal.length; i++) { let s = b[i]; for (let j = 0; j < c; j++) s += w[k++] * x[j]; sal[i] = s; } return sal; };
   const norma = (n, x, sal) => { const w = P[n + ".weight"], b = P[n + ".bias"]; let m = 0, v = 0; for (const a of x) m += a; m /= A; for (const a of x) v += (a - m) ** 2; v = 1 / Math.sqrt(v / A + 1e-5); for (let i = 0; i < A; i++) sal[i] = (x[i] - m) * v * w[i] + b[i]; return sal; };
   const abc = [...J.abc], num = Object.fromEntries(abc.map((c, i) => [c, i]));
+  const medio = () => { const m = new Float32Array(A); for (let j = 0; j < C; j++) for (let i = 0; i < A; i++) m[i] += P["lugar.weight"][j * A + i] / C; return m; };   // un lugar cualquiera: el mismo para todas
   // Una cinta recuerda lo que ya ha leído: así cada letra nueva cuesta lo mismo que la primera
-  function cinta() {
+  function cinta({ mira: apunta = false, capas = false, apaga = [] } = {}) {
+    const no = new Set(apaga), lugar = no.has("lugar") ? medio() : null;
     const K = Array.from({ length: L }, () => new Float32Array(C * A)), V = Array.from({ length: L }, () => new Float32Array(C * A));
     const x = new Float32Array(A), h = new Float32Array(A), qkv = new Float32Array(3 * A), mira = new Float32Array(A), sube = new Float32Array(4 * A), nota = new Float32Array(C); let p = 0;
+    const dice = () => lineal("final", norma("norma", x, h), new Float32Array(abc.length));
     return {
-      get largo() { return p; },
+      mirada: null, dicen: null, get largo() { return p; },
       lee(t) {
         if (p >= C) throw new Error("No caben más letras");
-        for (let i = 0; i < A; i++) x[i] = P["letra.weight"][t * A + i] + P["lugar.weight"][p * A + i];
+        for (let i = 0; i < A; i++) x[i] = P["letra.weight"][t * A + i] + (lugar ? lugar[i] : P["lugar.weight"][p * A + i]);
+        if (apunta) this.mirada = []; if (capas) this.dicen = [dice()];
         for (let l = 0; l < L; l++) {
+          if (apunta) this.mirada[l] = [];
           const b = "bloques." + l + ".", k = K[l], v = V[l];
           lineal(b + "qkv", norma(b + "norma1", x, h), qkv); k.set(qkv.subarray(A, 2 * A), p * A); v.set(qkv.subarray(2 * A), p * A); mira.fill(0);
-          for (let c = 0; c < H; c++) {                                   // cada cabeza decide a qué letras de antes mira
-            let max = -Infinity, suma = 0;
-            for (let j = 0; j <= p; j++) { let s = 0; for (let i = 0, a = c * D, z = j * A + c * D; i < D; i++) s += qkv[a + i] * k[z + i]; nota[j] = s /= Math.sqrt(D); if (s > max) max = s; }
-            for (let j = 0; j <= p; j++) suma += nota[j] = Math.exp(nota[j] - max);
-            for (let j = 0; j <= p; j++) { const w = nota[j] / suma; for (let i = 0, z = j * A + c * D; i < D; i++) mira[c * D + i] += w * v[z + i]; }
+          if (!no.has("mirar" + (l + 1))) {
+            for (let c = 0; c < H; c++) {                                 // cada cabeza decide a qué letras de antes mira
+              let max = -Infinity, suma = 0;
+              for (let j = 0; j <= p; j++) { let s = 0; for (let i = 0, a = c * D, z = j * A + c * D; i < D; i++) s += qkv[a + i] * k[z + i]; nota[j] = s /= Math.sqrt(D); if (s > max) max = s; }
+              for (let j = 0; j <= p; j++) suma += nota[j] = Math.exp(nota[j] - max);
+              if (apunta) this.mirada[l][c] = Float32Array.from(nota.subarray(0, p + 1), n => n / suma);
+              if (!no.has((l + 1) + "." + (c + 1))) for (let j = 0; j <= p; j++) { const w = nota[j] / suma; for (let i = 0, z = j * A + c * D; i < D; i++) mira[c * D + i] += w * v[z + i]; }
+            }
+            lineal(b + "sale", mira, h); for (let i = 0; i < A; i++) x[i] += h[i];
           }
-          lineal(b + "sale", mira, h); for (let i = 0; i < A; i++) x[i] += h[i];
-          lineal(b + "sube", norma(b + "norma2", x, h), sube); for (let i = 0; i < 4 * A; i++) if (sube[i] < 0) sube[i] = 0;
-          lineal(b + "baja", sube, h); for (let i = 0; i < A; i++) x[i] += h[i];
+          if (!no.has("pensar" + (l + 1))) {
+            lineal(b + "sube", norma(b + "norma2", x, h), sube); for (let i = 0; i < 4 * A; i++) if (sube[i] < 0) sube[i] = 0;
+            lineal(b + "baja", sube, h); for (let i = 0; i < A; i++) x[i] += h[i];
+          }
+          if (capas) this.dicen.push(dice());
         }
-        p++; return lineal("final", norma("norma", x, h), new Float32Array(abc.length));
+        p++; return dice();
       }
     };
   }

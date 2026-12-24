@@ -128,7 +128,7 @@ En cuanto puede, vuelve a lo que se sabe: Quijada o Quesada.
 
 ### 5 · El nuestro
 
-Y este es el modelo del capítulo 11, que ha leído el libro casi entero. Apartamos el 5 % del final, y no lo ha visto nunca.
+Y este es el modelo que montamos en la parte II, que ha leído el libro casi entero. Apartamos el 5 % del final, y no lo ha visto nunca.
 
 ```{anywidget} ../widgets/curvas.mjs
 {"archivo":"datos/entrenamiento.json","tope":5,"marcas":[0,1000,2000,3000,4000,5000],"titulo":"Con dos millones de letras","etiqueta":"5 · El Quijote","idea":"La misma gráfica, con doscientas veces más texto.",

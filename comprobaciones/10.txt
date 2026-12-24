@@ -1,0 +1,70 @@
+== 1 · cuántas veces juega
+letras por paso 4096 · en 5.000 pasos 20480000 · letras para aprender 1984502 · vueltas al libro 10.3
+GPT-3, 300.000 millones de fichas: veces más 14648
+20 letras · el modelo acierta 11 · una de las señales por donde conjeturaron se moría  | fue el haber vuelto 
+20 letras · el modelo acierta 11 · Yo tengo juicio ya,  | libre y claro, sin l
+20 letras · el modelo acierta 13 · Para mí sola  | nació don Quijote, y
+
+== 2 · el error
+100.0% → 0.00 · 90.0% → 0.11 · 50.0% → 0.69 · 30.0% → 1.20 · 10.0% → 2.30 · 1.3% → 4.32 · 0.1% → 6.91
+paso 0 error 4.3568 apuesta 1.3% duda entre 78.0 bits 6.29
+paso 100 error 2.2995 apuesta 10.0% duda entre 10.0 bits 3.32
+paso 300 error 2.2389 apuesta 10.7% duda entre 9.4 bits 3.23
+paso 500 error 2.0681 apuesta 12.6% duda entre 7.9 bits 2.98
+paso 1000 error 1.6096 apuesta 20.0% duda entre 5.0 bits 2.32
+paso 1500 error 1.4479 apuesta 23.5% duda entre 4.3 bits 2.09
+paso 2000 error 1.3585 apuesta 25.7% duda entre 3.9 bits 1.96
+paso 2500 error 1.302 apuesta 27.2% duda entre 3.7 bits 1.88
+paso 3000 error 1.2675 apuesta 28.2% duda entre 3.6 bits 1.83
+paso 3500 error 1.2402 apuesta 28.9% duda entre 3.5 bits 1.79
+paso 4000 error 1.2208 apuesta 29.5% duda entre 3.4 bits 1.76
+paso 4500 error 1.2101 apuesta 29.8% duda entre 3.4 bits 1.75
+paso 5000 error 1.2037 apuesta 30.0% duda entre 3.3 bits 1.74
+segundos 2090 minutos 34.8 por paso 0.42
+
+== 3 · las etapas
+paso 0 · existen 11.5% · miran una, dos y tres atrás [0.007, 0.007, 0.007] · ¶¡B.UGáCí)qQU«v»dJóOh QOÍYQZJZBLúgÍ¡A«Íész(B¶íFxI)VAIoCqñ!S(BEüOCsyLZdméáCzv¶FbzPTPoúIRmZ?oÁshá"M¶rZmñahZH»OÍÉ¶gNm¡zSM¶:
+paso 100 · existen 37.2% · miran una, dos y tres atrás [0.008, 0.007, 0.007] ·  ela fe míqu evade se l hospase pre desielanda s ca mo qur ndestijoncoma lon lo baco demenocos pa rimomho l y l co, dero
+paso 300 · existen 39.9% · miran una, dos y tres atrás [0.009, 0.008, 0.007] ·  ela fe drquencade se l a suese lge de quesía estra do que ndestistas ma lon lo y co demenocue pa rimanci l y l co, dero
+paso 500 · existen 50.1% · miran una, dos y tres atrás [0.149, 0.03, 0.017] ·  el vue míque vade se la har ten ga de lel a a sachabo que no se sa para lo paberachadrmentas que rienariel salgomezos, 
+paso 1000 · existen 78.4% · miran una, dos y tres atrás [0.98, 0.548, 0.108] ·  el vuestr los cuerto el mucho. Cuando que no es tal o que no se se para los mi bacostimanos de a los acos y algos, de l
+paso 1500 · existen 83.4% · miran una, dos y tres atrás [0.992, 0.897, 0.478] ·  el vuestro cumplo que en su tengo adesterme a su cubierto ni señora descanta bien o demás cosa, del amor la venta, de l
+paso 2000 · existen 87.7% · miran una, dos y tres atrás [0.998, 0.986, 0.704] ·  el vuelto los cuales le habían de adversos días con o que no se la principia bien o demás cosa y remedia la venta, de l
+paso 2500 · existen 91.5% · miran una, dos y tres atrás [0.998, 0.993, 0.808] ·  el ventero, y admira la más de la más que aquel caballero no se la principal barba, dimente que eres ahora se ha quiero
+paso 3000 · existen 92.4% · miran una, dos y tres atrás [0.999, 0.995, 0.853] ·  el ventero, y admirado a su padre a los libros de Arcel, Sancho Panza, y de los acostros y se pudieran reciban continen
+paso 3500 · existen 93.2% · miran una, dos y tres atrás [0.999, 0.997, 0.882] ·  el viejo que volvía. El cual es gente que no está venía sentir, sino mayor que tanto después que lo haya le veía que so
+paso 4000 · existen 93.5% · miran una, dos y tres atrás [0.999, 0.996, 0.892] ·  el viejo que vinió a la haz de la más que aquel caballero no se la principal barbero, mejor de allá alguna señora, de l
+paso 4500 · existen 96.4% · miran una, dos y tres atrás [0.999, 0.997, 0.898] ·  el viejo que viniese la historia en el sueño estaba y que no se le pareció que tocase más cosa a lo que Sancho Panza, q
+paso 5000 · existen 96.4% · miran una, dos y tres atrás [0.999, 0.997, 0.897] ·  el viejo que vinió a la más de la más que aquel caballero no se la principal barbero; mas cuanto le haya le visto, de r
+
+== 5 · tamaños
+ancho 24 · parámetros 38763 · error 1.8719 · apuesta 15.4% · con lo leído 1.864 · error en el paso 1.000 2.1918
+ancho 48 · parámetros 132747 · error 1.5915 · apuesta 20.4% · con lo leído 1.5751 · error en el paso 1.000 2.0327
+ancho 96 · parámetros 486603 · error 1.3937 · apuesta 24.8% · con lo leído 1.3677 · error en el paso 1.000 1.8522
+ancho 192 · parámetros 1857867 · error 1.2037 · apuesta 30.0% · con lo leído 1.147 · error en el paso 1.000 1.6096
+
+== 6 · contar cinco letras y escribir
+principios distintos de cinco letras: 118530 · casillas con algo: 260884
+contando: existen 96.9% · entrenado: 96.4%
+  ·  razones y de la quien en su amo le salimos bendición, y así, no ha de verme envían acomodóse la formado en la manera —dijo que su amo y la ordenó que allí viese se le tiras, todos enemiga mía ni de todos leguas, y esa carta verdad, diciendo a don Quijote—. ¿N
+  ·  Tolomeo, otros: "Tened por el mudan desalmantiendo:¶—¡Arma, ni temor por ser vuestra merced al rucio a ellos libro o mala sin letras pensamientos siglos han molino; que respondió la acogimientos mozos que se llaman de había ser tenía de todo estudiante vea di
+  ·  me escapaba de su voluntad y recogimiento de la escoja a su compusieron algunos velar la narices a su dueña Quitármela deshacer por el ventero de los se decir ver los del amorosa como ésos?¶—No hay más diviso, os hacía sucediere bien por bien. Porque la cabal
+  ·  al del alma enviado a un mesmo es precio de la parte no lo que me ha de desdichas.¶—No es cosa de carme contra lugar ni al cura que por trazas, desesperar en borracherías saldrá levanta, con muchas en que por acuda al caso los he estando había de cupo en los 
+  entrenado: 
+  ·  el viejo que vinió a la más de la más que aquel caballero no se la principal barbero; mas cuanto le haya le visto, de responder ni se podría hecho a la daña de entrar en la tierra ancasión de todos los caballeros andantes caballeros andantes, y qué tengo por  
+  ·  de su parte que albardaba en la venta, y tú más obligó que tan buena fuerza una vez pregunte que no el mesmo libro es vista hacer a su grado buen día libre el camino. Ríase de la verdad que el señor don Quijote la boca y franjea con el ventero, que eran su pr 
+  ·  escrito, pues, con tu criado y principio, aunque me burla que yo no está muy bien muerto, y yo de podle saber no ser caballero que quizá andan otro por tu mujer, y si se hará ladrón de donde ser el que se diese; porque no hacía para que no hablar más de aquel
+
+== A fondo · el empujón
+a 50 %, e 30 %, o 20 %, y era la e: [0.5, -0.7, 0.2]
+
+== ejercicio 4 · qué aprende antes (lo que apuesta por la correcta, en el final del libro)
+{'espacio tras la coma': 60, 'c de Dulcinea': 27, 'cerrar la exclamación': 58} casos
+paso 100 {'espacio tras la coma': '94%', 'c de Dulcinea': '1%', 'cerrar la exclamación': '0%'}
+paso 300 {'espacio tras la coma': '99%', 'c de Dulcinea': '1%', 'cerrar la exclamación': '0%'}
+paso 500 {'espacio tras la coma': '100%', 'c de Dulcinea': '1%', 'cerrar la exclamación': '0%'}
+paso 1000 {'espacio tras la coma': '100%', 'c de Dulcinea': '84%', 'cerrar la exclamación': '0%'}
+paso 1500 {'espacio tras la coma': '100%', 'c de Dulcinea': '98%', 'cerrar la exclamación': '4%'}
+paso 2000 {'espacio tras la coma': '100%', 'c de Dulcinea': '99%', 'cerrar la exclamación': '7%'}
+paso 3000 {'espacio tras la coma': '100%', 'c de Dulcinea': '99%', 'cerrar la exclamación': '14%'}
+paso 5000 {'espacio tras la coma': '100%', 'c de Dulcinea': '100%', 'cerrar la exclamación': '14%'}

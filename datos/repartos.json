@@ -1,0 +1,162 @@
+{
+ "repartidor": "o200k_base",
+ "fichas": 199998,
+ "fecha": "2026-12-24",
+ "cortes": [
+  {
+   "texto": "ferrocarril",
+   "fichas": [
+    [
+     855,
+     "fer"
+    ],
+    [
+     27212,
+     "roc"
+    ],
+    [
+     1614,
+     "arr"
+    ],
+    [
+     311,
+     "il"
+    ]
+   ]
+  },
+  {
+   "texto": "Barcelona",
+   "fichas": [
+    [
+     119516,
+     "Barcelona"
+    ]
+   ]
+  },
+  {
+   "texto": "murciélago",
+   "fichas": [
+    [
+     88762,
+     "mur"
+    ],
+    [
+     2114,
+     "ci"
+    ],
+    [
+     6778,
+     "él"
+    ],
+    [
+     6334,
+     "ago"
+    ]
+   ]
+  },
+  {
+   "texto": "strawberry",
+   "fichas": [
+    [
+     302,
+     "st"
+    ],
+    [
+     1618,
+     "raw"
+    ],
+    [
+     19772,
+     "berry"
+    ]
+   ]
+  },
+  {
+   "texto": "1857867",
+   "fichas": [
+    [
+     14741,
+     "185"
+    ],
+    [
+     47002,
+     "786"
+    ],
+    [
+     22,
+     "7"
+    ]
+   ],
+   "nombre": "1857867"
+  },
+  {
+   "texto": "¿Cómo te llamas?",
+   "fichas": [
+    [
+     99293,
+     "¿Cómo"
+    ],
+    [
+     729,
+     " te"
+    ],
+    [
+     20890,
+     " llam"
+    ],
+    [
+     288,
+     "as"
+    ],
+    [
+     30,
+     "?"
+    ]
+   ]
+  },
+  {
+   "texto": "👩‍🏫",
+   "fichas": [
+    [
+     28823,
+     "F0 9F 91"
+    ],
+    [
+     102,
+     "A9"
+    ],
+    [
+     2524,
+     "U+200D"
+    ],
+    [
+     52622,
+     "F0 9F 8F"
+    ],
+    [
+     104,
+     "AB"
+    ]
+   ],
+   "nombre": "Un emoji"
+  }
+ ],
+ "idiomas": {
+  "inglés": {
+   "letras": 170,
+   "fichas": 33
+  },
+  "español": {
+   "letras": 171,
+   "fichas": 38
+  },
+  "catalán": {
+   "letras": 166,
+   "fichas": 50
+  },
+  "euskera": {
+   "letras": 178,
+   "fichas": 54
+  }
+ }
+}

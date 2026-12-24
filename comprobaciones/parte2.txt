@@ -1,0 +1,122 @@
+
+== 6 · palabras del Quijote
+2088950 letras, 75 distintas · 381306 palabras, 22946 distintas · 11182 una sola vez
+las diez más usadas: ['que', 'de', 'y', 'la', 'a', 'en', 'el', 'no', 'los', 'se'] 28.7 %
+en el 5 % final: 18889 palabras, 722 no están en la lista: ['aprietos', 'brotar', 'fraudes']
+uniones → fichas, largo, letras por ficha: [(0, 75, 2088950, 1.0), (100, 175, 1145130, 1.82), (1000, 1075, 703767, 2.97), (4000, 4075, 549694, 3.8)] · la octava: que · A y a: 12 36 · otorrinolaringólogo en el libro: False
+ejercicio 2: [['a', 'n', 4], ['an', 'a', 2]]
+
+== 7 · la tabla de letras
+22 de 24 tienen de vecina a su mayúscula; no: [('x', 's'), ('z', 'í')]
+'n' [('N', 0.67), ('R', 0.18), ('ñ', 0.17), ('Z', 0.17)]
+'t' [('T', 0.63), ('l', 0.17), ('g', 0.15), ('G', 0.14)]
+'a' [('A', 0.52), ('á', 0.24), ('Á', 0.17), ('-', 0.16)]
+'.' [('?', 0.72), ('!', 0.67), ('»', 0.48), (';', 0.48)]
+'á' [('Á', 0.67), ('É', 0.65), ('é', 0.63), ('ú', 0.59)]
+'¿' [('¡', 0.57), ('(', 0.49), ('—', 0.47), ('q', 0.42)]
+'x' [('s', 0.41), (')', 0.37), ('D', 0.34), ('O', 0.33)]
+X en números romanos: 173 de 174
+al azar en 192 dimensiones: media 0.06, máximo de un millón 0.37
+al azar en 2 dimensiones: media 0.64, máximo de un millón 1.00
+
+== 7 · la tabla de palabras
+1667 palabras
+caballo [('rocinante', 0.78), ('rucio', 0.7), ('asno', 0.66), ('ancas', 0.65), ('sobre', 0.63), ('jumento', 0.56), ('silla', 0.55)]
+cura [('barbero', 0.81), ('canónigo', 0.7), ('bachiller', 0.68), ('licenciado', 0.6), ('carrasco', 0.57), ('sansón', 0.56), ('don', 0.55)]
+princesa [('reina', 0.82), ('infanta', 0.74), ('dulcinea', 0.74), ('señora', 0.73), ('toboso', 0.72), ('encantada', 0.6), ('labradora', 0.58)]
+dos [('tres', 0.68), ('cuatro', 0.63), ('los', 0.54), ('demás', 0.52), ('cuales', 0.51), ('uno', 0.49), ('seis', 0.47)]
+respondió [('dijo', 0.83), ('replicó', 0.8), ('sancho', 0.75), ('señor', 0.65), ('eso', 0.64), ('entiendo', 0.62), ('digo', 0.58)]
+blanco [('negro', 0.75), ('verde', 0.67), ('cubierto', 0.64), ('lienzo', 0.63), ('traía', 0.6), ('paño', 0.59), ('vestida', 0.56)]
+vino [('vinieron', 0.44), ('hizo', 0.41), ('suelo', 0.38), ('gigante', 0.38), ('momento', 0.37), ('en', 0.37), ('falta', 0.37)]
+mujer [('honrada', 0.66), ('hija', 0.66), ('honesta', 0.61), ('hermosa', 0.6), ('teresa', 0.58), ('marido', 0.56), ('doncella', 0.53)]
+hombre [('viejo', 0.56), ('labrador', 0.53), ('honrado', 0.51), ('loco', 0.49), ('hermoso', 0.49), ('talle', 0.49), ('buen', 0.48)]
+triste [('figura', 0.56), ('pensativo', 0.53), ('muerte', 0.43), ('entonces', 0.42), ('largo', 0.41), ('parar', 0.39), ('molido', 0.38)]
+blanco negro 0.75
+loco cuerdo 0.75
+vida muerte 0.64
+rey - hombre + mujer: [('rey', 0.59), ('mujer', 0.54), ('hija', 0.42), ('patria', 0.42)] · reina sale 56 veces · vino, 137
+
+== 8 · contar las últimas letras
+últimas  0: visto 100.0 % · error 3.022 · apuesta 4.9 %
+últimas  1: visto 100.0 % · error 2.258 · apuesta 10.5 %
+últimas  2: visto 100.0 % · error 1.877 · apuesta 15.3 %
+últimas  3: visto  99.8 % · error 1.558 · apuesta 21.1 %
+últimas  4: visto  99.2 % · error 1.363 · apuesta 25.6 %
+últimas  5: visto  97.2 % · error 1.303 · apuesta 27.2 %
+últimas  6: visto  92.7 % · error 1.318 · apuesta 26.8 %
+últimas  7: visto  85.1 % · error 1.368 · apuesta 25.5 %
+últimas  8: visto  75.1 % · error 1.433 · apuesta 23.9 %
+últimas  9: visto  64.0 % · error 1.505 · apuesta 22.2 %
+últimas 10: visto  52.8 % · error 1.573 · apuesta 20.7 %
+
+== 8 · las cabezas (15360 letras que no ha leído)
+todas: error 1.177 · apuesta 30.8 %
+1.1 a la de antes 1, dos antes 1, tres antes 1, a espacios 23 · sin ella: error 1.219 · apuesta 29.6 %
+1.2 a la de antes 0, dos antes 1, tres antes 90, a espacios 19 · sin ella: error 1.287 · apuesta 27.6 %
+1.3 a la de antes 0, dos antes 100, tres antes 0, a espacios 18 · sin ella: error 1.735 · apuesta 17.6 %
+1.4 a la de antes 1, dos antes 1, tres antes 1, a espacios 25 · sin ella: error 1.269 · apuesta 28.1 %
+1.5 a la de antes 1, dos antes 1, tres antes 1, a espacios 21 · sin ella: error 1.282 · apuesta 27.7 %
+1.6 a la de antes 100, dos antes 0, tres antes 0, a espacios 18 · sin ella: error 2.340 · apuesta 9.6 %
+2.1 a la de antes 4, dos antes 4, tres antes 3, a espacios 71 · sin ella: error 1.180 · apuesta 30.7 %
+2.2 a la de antes 1, dos antes 1, tres antes 1, a espacios 15 · sin ella: error 1.188 · apuesta 30.5 %
+2.3 a la de antes 14, dos antes 10, tres antes 3, a espacios 19 · sin ella: error 1.180 · apuesta 30.7 %
+2.4 a la de antes 5, dos antes 5, tres antes 3, a espacios 29 · sin ella: error 1.178 · apuesta 30.8 %
+2.5 a la de antes 1, dos antes 1, tres antes 1, a espacios 34 · sin ella: error 1.179 · apuesta 30.7 %
+2.6 a la de antes 5, dos antes 8, tres antes 5, a espacios 8 · sin ella: error 1.180 · apuesta 30.7 %
+3.1 a la de antes 19, dos antes 16, tres antes 8, a espacios 19 · sin ella: error 1.184 · apuesta 30.6 %
+3.2 a la de antes 23, dos antes 14, tres antes 8, a espacios 35 · sin ella: error 1.184 · apuesta 30.6 %
+3.3 a la de antes 13, dos antes 16, tres antes 11, a espacios 6 · sin ella: error 1.188 · apuesta 30.5 %
+3.4 a la de antes 8, dos antes 12, tres antes 10, a espacios 12 · sin ella: error 1.183 · apuesta 30.6 %
+3.5 a la de antes 9, dos antes 10, tres antes 10, a espacios 34 · sin ella: error 1.186 · apuesta 30.5 %
+3.6 a la de antes 14, dos antes 15, tres antes 11, a espacios 86 · sin ella: error 1.217 · apuesta 29.6 %
+4.1 a la de antes 10, dos antes 10, tres antes 6, a espacios 61 · sin ella: error 1.183 · apuesta 30.6 %
+4.2 a la de antes 4, dos antes 5, tres antes 3, a espacios 16 · sin ella: error 1.196 · apuesta 30.2 %
+4.3 a la de antes 6, dos antes 6, tres antes 5, a espacios 12 · sin ella: error 1.182 · apuesta 30.7 %
+4.4 a la de antes 8, dos antes 8, tres antes 7, a espacios 8 · sin ella: error 1.182 · apuesta 30.7 %
+4.5 a la de antes 9, dos antes 8, tres antes 6, a espacios 37 · sin ella: error 1.181 · apuesta 30.7 %
+4.6 a la de antes 4, dos antes 5, tres antes 4, a espacios 19 · sin ella: error 1.184 · apuesta 30.6 %
+sin la 1.6 y la 4.6 en el plural: 's' 55.5 ' ' 19.0 'd' 13.3 ',' 7.5 | 's' 86.9 ' ' 8.3 ',' 3.1 ';' 0.5
+'Las doncella' 12 's' 98.2 ' ' 1.1 ',' 0.3 ';' 0.1
+'La doncella' 11 ' ' 64.9 ',' 23.6 ';' 3.9 '.' 3.5
+'Las dos hermosas y discretas doncella' 37 's' 99.4 ' ' 0.3 ',' 0.1 'n' 0.1
+'La muy hermosa y discreta doncella' 34 ' ' 52.2 ',' 24.5 '.' 8.6 ';' 7.2
+'La princesa, que venía de muy lejos, estaba muy cansad' 54 'o' 72.0 'a' 24.6 'u' 2.5 'e' 0.4
+'El caballero, que venía de muy lejos, estaba muy cansad' 55 'o' 73.5 'a' 23.2 'u' 2.5 'e' 0.4
+4.6 'Las doncella' 's'@2 80 'a'@11 8 'n'@6 5 ' '@3 4
+4.6 'La doncella' ' '@2 77 'a'@1 7 'a'@10 6 'n'@5 4
+4.6 'Las dos hermosas y discretas doncella' 's'@27 58 's'@15 22 's'@2 7 'a'@36 3
+1.6 'Sancho Panza miró a su amo' 'm'@24 100 'z'@10 0 'u'@21 0 'P'@7 0
+1.3 'Sancho Panza miró a su amo' 'a'@23 100 ' '@22 0 ' '@6 0 'n'@9 0
+1.2 'Sancho Panza miró a su amo' ' '@22 85 'u'@21 11 'a'@23 1 'm'@24 0
+3.6 'En un lugar de la Mancha' ' '@17 91 ' '@14 7 'M'@18 1 ' '@11 1
+3.3 'Sancho Panza miró a su amo y le dijo que' 'q'@37 51 'd'@32 16 'l'@29 11 'i'@33 6
+1.5 'En un lugar de la Mancha, de cuyo nombre' 'e'@39 39 'e'@27 27 'e'@13 26 'y'@31 3
+1.4 'Sancho Sancho San' 'n'@9 34 'n'@2 30 'n'@16 29 'S'@7 1
+3.3 'Sancho Sancho San' 'S'@14 67 'S'@7 20 'a'@15 5 ' '@13 3
+4.1 'Sancho Sancho San' 'S'@14 62 'S'@7 28 ' '@13 3 'S'@0 2
+
+== 9 · qué diría tras cada bloque
+tras 0 error 3.83 · apuesta 2.2 %
+tras 1 error 2.26 · apuesta 10.4 %
+tras 2 error 1.95 · apuesta 14.2 %
+tras 3 error 1.52 · apuesta 21.9 %
+tras 4 error 1.18 · apuesta 30.8 %
+'El caballero entró en la vent' 'r' 20.2 '¿' 8.6 '¡' 6.8 | 'e' 45.8 'a' 16.5 'u' 13.4 | 'u' 52.2 'e' 25.5 'a' 13.8 | 'u' 70.1 'e' 14.4 'a' 7.4 | 'a' 76.2 'e' 22.1 'u' 1.1
+'Las doncella' 'ñ' 25.0 'd' 13.0 ' ' 6.4 | 'n' 29.9 ' ' 18.5 ',' 12.0 | 'n' 38.6 's' 25.9 ' ' 12.6 | 's' 77.5 ' ' 10.2 ',' 5.9 | 's' 98.2 ' ' 1.1 ',' 0.3
+'Don Quijote de la Manch' 'x' 16.4 'í' 8.0 'ó' 6.6 | 'a' 57.2 'o' 27.1 'i' 4.3 | 'a' 55.2 'o' 38.7 'e' 2.1 | 'a' 94.9 'o' 1.4 'u' 1.0 | 'a' 99.6 'u' 0.1 'ó' 0.1
+
+== 9 · quitar piezas
+sin lugar error 2.806 · apuesta 6.0 %
+sin mirar1 error 2.890 · apuesta 5.6 %
+sin mirar2 error 1.217 · apuesta 29.6 %
+sin mirar3 error 1.319 · apuesta 26.7 %
+sin mirar4 error 1.233 · apuesta 29.2 %
+sin pensar1 error 2.010 · apuesta 13.4 %
+sin pensar2 error 1.247 · apuesta 28.7 %
+sin pensar3 error 1.307 · apuesta 27.1 %
+sin pensar4 error 1.489 · apuesta 22.6 %
+sin mirar en ninguno error 3.054 · apuesta 4.7 %
+roma / amor sin lugar: 'd' 36.1 'r' 23.2 'n' 14.6 | 'd' 32.8 'r' 24.6 'n' 11.7 | 'd' 27.9 'r' 16.5 'n' 13.2 · con lugar: 'n' 33.9 ' ' 15.4 'd' 14.0 | 'r' 22.4 'd' 21.5 'n' 17.3
+
+== 9 · dónde están los números
+{'letra': 14400, 'lugar': 49152, 'normas': 3456, 'mirar': 592896, 'pensar': 1183488, 'final': 14475} 1857867 pensar: 64 %
