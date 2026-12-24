@@ -1,0 +1,310 @@
+{
+ "quien-responde": {
+  "sabidos": 36,
+  "acierta": 36,
+  "calla_sabiendo": 0,
+  "desconocidos": 64,
+  "calla": 0,
+  "seguridad_sabidos": 1.0,
+  "seguridad_otros": 0.753,
+  "muy_seguro_y_mal": 24,
+  "ejemplos": [
+   [
+    "Caperucita",
+    "La mujer de Anselmo.",
+    0.9387
+   ],
+   [
+    "Eduardo Medina",
+    "Un doncella de la duquesa.",
+    0.284
+   ],
+   [
+    "Mario Ferrer",
+    "Un bandolero catalán.",
+    0.753
+   ],
+   [
+    "Tomás Gallego",
+    "El amo de Andrés.",
+    0.3584
+   ],
+   [
+    "Pau Aguilar",
+    "Un gigante inventado.",
+    0.7823
+   ],
+   [
+    "Sergio Pons",
+    "El escudero de don Quijote.",
+    0.9915
+   ],
+   [
+    "Paula Ferrer",
+    "Un bandolero catalán.",
+    0.7884
+   ],
+   [
+    "Elisa Navarro",
+    "Un bandolero catalán.",
+    0.7905
+   ],
+   [
+    "Ramón Llull",
+    "Un bandolero catalán.",
+    0.7634
+   ],
+   [
+    "Amparo Ortega",
+    "Un caballero de los libros.",
+    0.4002
+   ],
+   [
+    "Víctor Crespo",
+    "Un bachiller del pueblo.",
+    0.9233
+   ],
+   [
+    "Beatriz Portinari",
+    "El enamorado de Quiteria.",
+    0.797
+   ],
+   [
+    "Gloria Lozano",
+    "El amo de Andrés.",
+    0.5662
+   ],
+   [
+    "Esteban Soler",
+    "Un bandolero catalán.",
+    0.9331
+   ]
+  ]
+ },
+ "quien-prudente": {
+  "sabidos": 36,
+  "acierta": 36,
+  "calla_sabiendo": 0,
+  "desconocidos": 64,
+  "calla": 62,
+  "seguridad_sabidos": 1.0,
+  "seguridad_otros": 0.984,
+  "muy_seguro_y_mal": 0,
+  "ejemplos": [
+   [
+    "Caperucita",
+    "No lo sé.",
+    0.99
+   ],
+   [
+    "Eduardo Medina",
+    "No lo sé.",
+    0.9998
+   ],
+   [
+    "Mario Ferrer",
+    "No lo sé.",
+    0.9975
+   ],
+   [
+    "Tomás Gallego",
+    "No lo sé.",
+    0.9996
+   ],
+   [
+    "Pau Aguilar",
+    "No lo sé.",
+    0.9999
+   ],
+   [
+    "Sergio Pons",
+    "No lo sé.",
+    0.9999
+   ],
+   [
+    "Paula Ferrer",
+    "No lo sé.",
+    0.9999
+   ],
+   [
+    "Elisa Navarro",
+    "No lo sé.",
+    1.0
+   ],
+   [
+    "Ramón Llull",
+    "No lo sé.",
+    0.9999
+   ],
+   [
+    "Amparo Ortega",
+    "No lo sé.",
+    1.0
+   ],
+   [
+    "Víctor Crespo",
+    "No lo sé.",
+    0.9999
+   ],
+   [
+    "Beatriz Portinari",
+    "No lo sé.",
+    0.9987
+   ],
+   [
+    "Gloria Lozano",
+    "No lo sé.",
+    1.0
+   ],
+   [
+    "Esteban Soler",
+    "No lo sé.",
+    0.9998
+   ]
+  ]
+ },
+ "ventana": [
+  {
+   "letras": "1-1",
+   "error": 2.204,
+   "acierta": 0.339
+  },
+  {
+   "letras": "2-2",
+   "error": 1.992,
+   "acierta": 0.363
+  },
+  {
+   "letras": "4-5",
+   "error": 1.423,
+   "acierta": 0.541
+  },
+  {
+   "letras": "8-9",
+   "error": 1.279,
+   "acierta": 0.597
+  },
+  {
+   "letras": "15-18",
+   "error": 1.268,
+   "acierta": 0.598
+  },
+  {
+   "letras": "29-36",
+   "error": 1.252,
+   "acierta": 0.604
+  },
+  {
+   "letras": "57-72",
+   "error": 1.213,
+   "acierta": 0.615
+  },
+  {
+   "letras": "113-144",
+   "error": 1.211,
+   "acierta": 0.618
+  },
+  {
+   "letras": "201-256",
+   "error": 1.204,
+   "acierta": 0.614
+  }
+ ],
+ "recuerda": {
+  "0": {
+   "veces": 196,
+   "acierta": 1.0,
+   "letras": 59
+  },
+  "1": {
+   "veces": 178,
+   "acierta": 1.0,
+   "letras": 102
+  },
+  "2": {
+   "veces": 163,
+   "acierta": 0.994,
+   "letras": 148
+  },
+  "3": {
+   "veces": 168,
+   "acierta": 1.0,
+   "letras": 193
+  }
+ },
+ "sin_decirlo": [
+  "Te llamas Ellama.",
+  0.115
+ ],
+ "cambia": {
+  "numeros": 1857867,
+  "distancia": 0.414
+ },
+ "examen-responde": 0.998,
+ "examen-decero": 0.977,
+ "examen-prudente": 0.995,
+ "examen-practica-600": 0.607,
+ "examen-practica-500": 0.559,
+ "filtrado": {
+  "responde": {
+   "vistas": {
+    "empieza": 1.0,
+    "acaba": 1.0,
+    "cuantas": 1.0,
+    "reves": 0.998,
+    "plural": 1.0,
+    "quien": 1.0,
+    "llamo": 1.0
+   },
+   "nuevas": {
+    "empieza": 1.0,
+    "acaba": 1.0,
+    "cuantas": 0.998,
+    "reves": 0.983,
+    "plural": 0.988,
+    "quien": 1.0,
+    "llamo": 1.0
+   }
+  },
+  "decero": {
+   "vistas": {
+    "empieza": 1.0,
+    "acaba": 1.0,
+    "cuantas": 0.998,
+    "reves": 0.925,
+    "plural": 1.0,
+    "quien": 1.0,
+    "llamo": 0.995
+   },
+   "nuevas": {
+    "empieza": 1.0,
+    "acaba": 1.0,
+    "cuantas": 1.0,
+    "reves": 0.932,
+    "plural": 0.944,
+    "quien": 1.0,
+    "llamo": 0.95
+   }
+  },
+  "practica-600": {
+   "vistas": {
+    "empieza": 0.998,
+    "acaba": 0.945,
+    "cuantas": 0.575,
+    "reves": 0.152,
+    "plural": 0.873,
+    "quien": 1.0,
+    "llamo": 0.85
+   },
+   "nuevas": {
+    "empieza": 0.993,
+    "acaba": 0.905,
+    "cuantas": 0.53,
+    "reves": 0.11,
+    "plural": 0.488,
+    "quien": 1.0,
+    "llamo": 0.315
+   }
+  }
+ }
+}

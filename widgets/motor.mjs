@@ -4,13 +4,14 @@
 // Para mirarlo por dentro (capítulos 8 y 9):  M.cinta({ mira: true })  deja en c.mirada[bloque][cabeza] cuánto ha mirado a cada letra;
 //   M.cinta({ capas: true })  deja en c.dicen lo que diría si parase al entrar o tras cada bloque;
 //   M.cinta({ apaga: ["1.6", "mirar2", "pensar4", "lugar"] })  trabaja sin esas piezas (cabeza 6 del bloque 1, mirar del bloque 2…).
-const AQUI = import.meta.url; let PROMESA = null;
-export function trae(base = new URL("../datos/modelo/", AQUI)) {
-  return PROMESA ||= (async () => {
+// Hay tres modelos con las mismas piezas:  trae()  el del Quijote;  trae("responde")  y  trae("prudente"),  los de la parte III.
+const AQUI = import.meta.url, PROMESAS = {};
+export function trae(nombre = "quijote", base = new URL("../datos/modelo/", AQUI)) {
+  return PROMESAS[nombre] ||= (async () => {
     const pide = async (n, q) => { const r = await fetch(new URL(n, base)); if (!r.ok) throw new Error(n + ": " + r.status); return r[q](); };
-    const [J, B] = await Promise.all([pide("quijote.json", "json"), pide("quijote.bin", "arrayBuffer")]);
+    const [J, B] = await Promise.all([pide(nombre + ".json", "json"), pide(nombre + ".bin", "arrayBuffer")]);
     return abre(J, B);
-  })().catch(e => { PROMESA = null; throw e; });
+  })().catch(e => { delete PROMESAS[nombre]; throw e; });
 }
 export function abre(J, B) {
   const P = {}, A = J.ancho, H = J.cabezas, L = J.capas, C = J.contexto, D = A / H;
@@ -66,6 +67,14 @@ export function reparte(notas, T = 1, quedan = 0) {
   const max = Math.max(...notas); let p = Array.from(notas, n => Math.exp((n - max) / T));
   if (quedan && quedan < p.length) { const corte = [...p].sort((a, b) => b - a)[quedan - 1]; p = p.map(x => x >= corte ? x : 0); }
   const s = p.reduce((a, b) => a + b); return p.map(x => x / s);
+}
+// Contesta como en un diálogo: lee el texto (que acaba en «\n—») y escribe hasta cambiar de párrafo. T = 0: gana siempre la favorita
+//   for await (const { texto, segura } of habla(M, "—¿Cómo te llamas?\n—")) …     «segura» es la probabilidad de haber dicho justo eso
+export async function* habla(M, texto, { T = 0, azar = dado(7), tope = 60, sigue = () => true } = {}) {
+  const c = M.cinta(); let p, s = "", segura = 1, n = 0; const espera = () => new Promise(r => setTimeout(r));
+  for (const x of texto) { if (!(x in M.num)) continue; p = c.lee(M.num[x]); if (++n % 24 === 0) { await espera(); if (!sigue()) return; } }
+  while (s.length < tope && c.largo < M.contexto) { const q = reparte(p, T || 1), i = T ? sortea(q, azar()) : q.indexOf(Math.max(...q)); segura *= q[i]; if (M.abc[i] === "\n") { yield { texto: s, segura, fin: true }; return; } s += M.abc[i]; p = c.lee(i); yield { texto: s, segura, fin: false }; await espera(); if (!sigue()) return; }
+  yield { texto: s, segura, fin: true, cortado: true };
 }
 export function dado(semilla) { let a = semilla >>> 0; return () => { a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
 export function sortea(p, u) { let s = 0, i = 0; for (; i < p.length; i++) { s += p[i]; if (u < s) return i; } while (!p[--i]); return i; }

@@ -1,0 +1,88 @@
+
+== 12 · Aprender a responder
+letras corregidas en «Con la m.»: 10
+responde  paso     0 {'olvida': 1.196, 'empieza': 0.0, 'acaba': 0.0, 'cuantas': 0.0, 'reves': 0.0, 'plural': 0.0, 'quien': 0.0, 'llamo': 0.0}
+responde  paso   100 {'olvida': 1.917, 'empieza': 0.08, 'acaba': 0.325, 'cuantas': 0.165, 'reves': 0.0, 'plural': 0.0, 'quien': 0.139, 'llamo': 0.0}
+responde  paso   300 {'olvida': 3.044, 'empieza': 0.98, 'acaba': 0.865, 'cuantas': 0.42, 'reves': 0.02, 'plural': 0.377, 'quien': 0.972, 'llamo': 0.12}
+responde  paso   600 {'olvida': 4.104, 'empieza': 1.0, 'acaba': 0.985, 'cuantas': 0.74, 'reves': 0.31, 'plural': 0.802, 'quien': 1.0, 'llamo': 0.75}
+responde  paso  1000 {'olvida': 4.866, 'empieza': 1.0, 'acaba': 1.0, 'cuantas': 0.895, 'reves': 0.735, 'plural': 0.901, 'quien': 1.0, 'llamo': 0.93}
+responde  paso  2000 {'olvida': 5.352, 'empieza': 1.0, 'acaba': 0.995, 'cuantas': 0.995, 'reves': 0.97, 'plural': 0.932, 'quien': 1.0, 'llamo': 0.98}
+responde  paso  3000 {'olvida': 5.624, 'empieza': 1.0, 'acaba': 1.0, 'cuantas': 1.0, 'reves': 0.985, 'plural': 0.988, 'quien': 1.0, 'llamo': 0.99}
+decero    paso     0 {'olvida': 4.355, 'empieza': 0.0, 'acaba': 0.0, 'cuantas': 0.0, 'reves': 0.0, 'plural': 0.0, 'quien': 0.0, 'llamo': 0.0}
+decero    paso   100 {'olvida': 3.071, 'empieza': 0.0, 'acaba': 0.005, 'cuantas': 0.0, 'reves': 0.0, 'plural': 0.0, 'quien': 0.0, 'llamo': 0.0}
+decero    paso   300 {'olvida': 3.674, 'empieza': 0.14, 'acaba': 0.17, 'cuantas': 0.26, 'reves': 0.0, 'plural': 0.0, 'quien': 0.0, 'llamo': 0.0}
+decero    paso   600 {'olvida': 4.298, 'empieza': 0.185, 'acaba': 0.455, 'cuantas': 0.54, 'reves': 0.0, 'plural': 0.006, 'quien': 0.583, 'llamo': 0.0}
+decero    paso  1000 {'olvida': 5.359, 'empieza': 0.99, 'acaba': 0.735, 'cuantas': 0.815, 'reves': 0.065, 'plural': 0.259, 'quien': 0.944, 'llamo': 0.32}
+decero    paso  2000 {'olvida': 6.155, 'empieza': 1.0, 'acaba': 0.985, 'cuantas': 0.945, 'reves': 0.535, 'plural': 0.92, 'quien': 1.0, 'llamo': 0.83}
+decero    paso  3000 {'olvida': 6.84, 'empieza': 1.0, 'acaba': 1.0, 'cuantas': 0.995, 'reves': 0.965, 'plural': 0.944, 'quien': 1.0, 'llamo': 0.94}
+cambio de los números: {'numeros': 1857867, 'distancia': 0.414}
+ejercicio 7: 0.31 y 1.84
+
+== 13 · Aprender lo que preferimos
+curva: {0: '50.0%', 1: '73.1%', 2: '88.1%', 3: '95.3%'}
+{'A': 1.02, 'B': 0.18, 'C': -1.19}
+A ganaría a C el 90% de las veces
+suelto paso    0: existen 90.1% · distintas 91.1% · letras por palabra 4.26 · se aleja 0.0 · ' el viejo que volvía. Que, pues lo había de dar a cuanto res'
+suelto paso   10: existen 95.2% · distintas 81.6% · letras por palabra 3.61 · se aleja 0.104 · ' el visto que vadí que en sí te diere siempre que yo o que n'
+suelto paso   20: existen 97.4% · distintas 71.6% · letras por palabra 3.12 · se aleja 0.24 · ' el vuestra merced que en sí te die que sea que tan bien que'
+suelto paso   30: existen 98.6% · distintas 54.3% · letras por palabra 2.88 · se aleja 0.523 · ' el vuelto lo que que le hay te dicho que y que que mo que n'
+suelto paso   40: existen 99.5% · distintas 22.3% · letras por palabra 2.86 · se aleja 1.546 · ' que que que que que que que todo que que que que que que qu'
+suelto paso   50: existen 100.0% · distintas 5.6% · letras por palabra 2.97 · se aleja 2.032 · ' que que que que que que que que que que que que que que que'
+suelto paso   60: existen 100.0% · distintas 5.2% · letras por palabra 2.98 · se aleja 2.109 · ' que que que que que que que que que que que que que que que'
+correa paso    0: existen 90.1% · distintas 91.1% · letras por palabra 4.26 · se aleja 0.0 · ' el viejo que volvía. Que, pues lo había de dar a cuanto res'
+correa paso   10: existen 94.2% · distintas 86.1% · letras por palabra 3.91 · se aleja 0.037 · ' el visto que vadí se le haga en gente que no es tal comer c'
+correa paso   20: existen 94.6% · distintas 86.4% · letras por palabra 3.75 · se aleja 0.04 · ' el viejo que vida se le había. El adelanto de su aventura n'
+correa paso   30: existen 95.2% · distintas 86.2% · letras por palabra 3.77 · se aleja 0.042 · ' el viejo que vida se le había. El adelante día tan bocando '
+correa paso   40: existen 95.3% · distintas 87.6% · letras por palabra 3.87 · se aleja 0.044 · ' el viejo que vida se le había. El adelante día tan boca que'
+correa paso   50: existen 94.8% · distintas 88.4% · letras por palabra 3.98 · se aleja 0.041 · ' el viejo que volvió al volver. El cual se ha de tal o que n'
+correa paso   60: existen 95.2% · distintas 87.4% · letras por palabra 3.9 · se aleja 0.044 · ' el viejo que vida se le haga en gente que no está ya con el'
+ejercicio 2: 2.20 · ejercicio 3: 90%
+
+== 14 · La ventana de contexto
+turno 1: lee 40, lleva 40
+turno 2: lee 80, lleva 120
+turno 5: lee 200, lleva 600
+turno 10: lee 400, lleva 2200
+turno 20: lee 800, lleva 8400
+{'letras': '1-1', 'error': 2.204, 'acierta': 0.339}
+{'letras': '2-2', 'error': 1.992, 'acierta': 0.363}
+{'letras': '4-5', 'error': 1.423, 'acierta': 0.541}
+{'letras': '8-9', 'error': 1.279, 'acierta': 0.597}
+{'letras': '15-18', 'error': 1.268, 'acierta': 0.598}
+{'letras': '29-36', 'error': 1.252, 'acierta': 0.604}
+{'letras': '57-72', 'error': 1.213, 'acierta': 0.615}
+{'letras': '113-144', 'error': 1.211, 'acierta': 0.618}
+{'letras': '201-256', 'error': 1.204, 'acierta': 0.614}
+se acuerda del nombre: {'0': {'veces': 196, 'acierta': 1.0, 'letras': 59}, '1': {'veces': 178, 'acierta': 1.0, 'letras': 102}, '2': {'veces': 163, 'acierta': 0.994, 'letras': 148}, '3': {'veces': 168, 'acierta': 1.0, 'letras': 193}}
+sin decírselo: ['Te llamas Ellama.', 0.115]
+ejercicio 1: 5 · ejercicio 2: 5500 21000 3.8 · ejercicio 3: 0.36 · un millón: 1.79 Quijotes
+miradas: 32896 500000500000 500500 2001000 · ejercicio 8: 1200 3000
+
+== 15 · Por qué se inventa cosas
+quien-responde {'sabidos': 36, 'acierta': 36, 'calla_sabiendo': 0, 'desconocidos': 64, 'calla': 0, 'seguridad_sabidos': 1.0, 'seguridad_otros': 0.753, 'muy_seguro_y_mal': 24, 'ejemplos': [['Caperucita', 'La mujer de Anselmo.', 0.9387], ['Eduardo Medina', 'Un doncella de la duquesa.', 0.284], ['Mario Ferrer', 'Un bandolero catalán.', 0.753], ['Tomás Gallego', 'El amo de Andrés.', 0.3584], ['Pau Aguilar', 'Un gigante inventado.', 0.7823], ['Sergio Pons', 'El escudero de don Quijote.', 0.9915], ['Paula Ferrer', 'Un bandolero catalán.', 0.7884], ['Elisa Navarro', 'Un bandolero catalán.', 0.7905], ['Ramón Llull', 'Un bandolero catalán.', 0.7634], ['Amparo Ortega', 'Un caballero de los libros.', 0.4002], ['Víctor Crespo', 'Un bachiller del pueblo.', 0.9233], ['Beatriz Portinari', 'El enamorado de Quiteria.', 0.797], ['Gloria Lozano', 'El amo de Andrés.', 0.5662], ['Esteban Soler', 'Un bandolero catalán.', 0.9331]]}
+quien-prudente {'sabidos': 36, 'acierta': 36, 'calla_sabiendo': 0, 'desconocidos': 64, 'calla': 62, 'seguridad_sabidos': 1.0, 'seguridad_otros': 0.984, 'muy_seguro_y_mal': 0, 'ejemplos': [['Caperucita', 'No lo sé.', 0.99], ['Eduardo Medina', 'No lo sé.', 0.9998], ['Mario Ferrer', 'No lo sé.', 0.9975], ['Tomás Gallego', 'No lo sé.', 0.9996], ['Pau Aguilar', 'No lo sé.', 0.9999], ['Sergio Pons', 'No lo sé.', 0.9999], ['Paula Ferrer', 'No lo sé.', 0.9999], ['Elisa Navarro', 'No lo sé.', 1.0], ['Ramón Llull', 'No lo sé.', 0.9999], ['Amparo Ortega', 'No lo sé.', 1.0], ['Víctor Crespo', 'No lo sé.', 0.9999], ['Beatriz Portinari', 'No lo sé.', 0.9987], ['Gloria Lozano', 'No lo sé.', 1.0], ['Esteban Soler', 'No lo sé.', 0.9998]]}
+fallar resta 0: mejor listón 0 % → nota 36 (acierta 36, inventa 64); sin listón, 36
+fallar resta 1: mejor listón 99 % → nota 29 (acierta 36, inventa 7); sin listón, -28
+fallar resta 3: mejor listón 99 % → nota 15 (acierta 36, inventa 7); sin listón, -156
+ejercicio 1: 1.25 0.0
+ejercicio 3: {0: (22, 24), 0.1: (19.4, 16.5), 1: (-4, -51)}
+ejercicio 7: -0.5 0.67 · ejercicio 8: 0.9 0.4
+
+== 16 · Medir si es bueno
+margen: {10: 31.6, 25: 20.0, 100: 10.0, 200: 7.1, 400: 5.0, 1000: 3.2, 10000: 1.0}
+A 60.7% · B 55.9% · 1000 preguntas
+exámenes de 10: A no gana el 56.3% (pierde el 10.0%)
+exámenes de 20: A no gana el 38.0% (pierde el 10.8%)
+exámenes de 50: A no gana el 16.8% (pierde el 6.8%)
+exámenes de 100: A no gana el 6.2% (pierde el 3.0%)
+exámenes de 300: A no gana el 0.3% (pierde el 0.1%)
+filtrado: {"responde": {"vistas": {"empieza": 1.0, "acaba": 1.0, "cuantas": 1.0, "reves": 0.998, "plural": 1.0, "quien": 1.0, "llamo": 1.0}, "nuevas": {"empieza": 1.0, "acaba": 1.0, "cuantas": 0.998, "reves": 0.983, "plural": 0.988, "quien": 1.0, "llamo": 1.0}}, "decero": {"vistas": {"empieza": 1.0, "acaba": 1.0, "cuantas": 0.998, "reves": 0.925, "plural": 1.0, "quien": 1.0, "llamo": 0.995}, "nuevas": {"empieza": 1.0, "acaba": 1.0, "cuantas": 1.0, "reves": 0.932, "plural": 0.944, "quien": 1.0, "llamo": 0.95}}, "practica-600": {"vistas": {"empieza": 0.998, "acaba": 0.945, "cuantas": 0.575, "reves": 0.152, "plural": 0.873, "quien": 1.0, "llamo": 0.85}, "nuevas": {"empieza": 0.993, "acaba": 0.905, "cuantas": 0.53, "reves": 0.11, "plural": 0.488, "quien": 1.0, "llamo": 0.315}}}
+examen: {'responde': 0.998, 'decero': 0.977, 'prudente': 0.995, 'practica-600': 0.607, 'practica-500': 0.559}
+El de 38.763 números: existen el 63.6%
+El de 132.747 números: existen el 78.5%
+El de 486.603 números: existen el 89.6%
+El de cinco letras: existen el 97.0%
+El del libro (1.857.867): existen el 95.0%
+Miguel de Cervantes: existen el 95.4%
+puntos: {100: '64.0%', 200: '76.0%', 400: '90.9%'}
+ejercicio 8: 5.9% y 11.8%

@@ -37,6 +37,13 @@ project:
         - file: capitulos/09-transformer.md
         - file: capitulos/10-entrenar.md
         - file: capitulos/11-elegir.md
+    - title: Parte III · De modelo a asistente
+      children:
+        - file: capitulos/12-responder.md
+        - file: capitulos/13-preferir.md
+        - file: capitulos/14-contexto.md
+        - file: capitulos/15-inventar.md
+        - file: capitulos/16-medir.md
 site:
   template: book-theme
   # Vuelta al hub (regla hub ↔ satélites de antonychanes.com), como en los otros libros de la colección.

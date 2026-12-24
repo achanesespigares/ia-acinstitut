@@ -7,3 +7,9 @@ __pycache__/
 vista/
 
 *.pgm
+
+*.medio
+# se vuelven a entrenar con modelo/responde.py y modelo/tamanos.py
+modelo/decero.pt
+modelo/practica-*.pt
+modelo/tamanos-*.pt

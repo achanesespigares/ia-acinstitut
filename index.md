@@ -10,7 +10,7 @@ Un modelo de lenguaje hace una sola cosa: decir qué cree que viene después. Es
 ```
 
 :::{note} En marcha
-Ya se pueden leer las partes I y II: del [capítulo 1](capitulos/01-modelo.md) al [11](capitulos/11-elegir.md). Serán 25 capítulos, en cinco partes.
+Ya se pueden leer las tres primeras partes: del [capítulo 1](capitulos/01-modelo.md) al [16](capitulos/16-medir.md). Serán 25 capítulos, en cinco partes.
 
 Si empiezas de cero: [cómo leer este libro](capitulos/00-como-leer.md).
 :::

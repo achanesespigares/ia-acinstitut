@@ -2,7 +2,7 @@
 
 Libro de inteligencia artificial de la colección «Mirar y ver» (AC Institut): Jupyter Book 2 (motor MyST), dos rutas (base y «A fondo») y publicación en GitHub Pages, en <https://ia.antonychanes.com>.
 
-De momento, las partes I y II (capítulos 1 a 11).
+De momento, las partes I, II y III (capítulos 1 a 16).
 
 El modelo del libro es un transformer de 1 857 867 parámetros, entrenado letra a letra con el *Quijote* en unos 35 minutos y sin tarjeta gráfica. Funciona dentro del navegador del lector: baja 1,9 MB una vez y no envía nada a ningún sitio.
 
@@ -15,11 +15,15 @@ modelo/etapas.py                  lo que escribe en cada momento del entrenamien
 modelo/tamanos.py                 el mismo entrenamiento con modelos más pequeños → modelo/tamanos.json
 modelo/fichas.py                  4.000 uniones de fichas con el Quijote → datos/fichas.json
 modelo/vectores.py                los mapas de letras y de palabras → datos/mapa-letras.json, mapa-palabras.json
+modelo/responde.py                le enseña a contestar siete clases de pregunta → modelo/responde.pt (y prudente.pt, decero.pt)
+modelo/premia.py                  lo premia por una sola cosa, con correa y sin ella → datos/premio.json
+modelo/examina.py                 las medidas de la parte III → datos/{clases,examen,arena}.json, modelo/medidas.json
 modelo/exporta.py                 lo pasa a lo que lee el navegador → datos/modelo/
 widgets/motor.mjs                 las mismas cuentas, en JavaScript
 widgets/letras.mjs                las probabilidades, la rifa y la temperatura
 widgets/{recta,baja,neurona,capa,cifras,grado,curvas}.mjs   los modelos de la parte I, que se entrenan o responden en el navegador
 widgets/{fichas,flechas,mapa,mirada,atencion,capas,piezas,dedo,etapas}.mjs   los de la parte II
+widgets/{chat,clases,prefiere,premio,ventana,umbral,arena,suerte}.mjs   los de la parte III
 widgets/base.mjs                  lo que comparten casi todos
 modelo/cifras.py                  las redes que leen cifras → datos/cifras.json
 modelo/memoria.py                 un modelo que memoriza 10.000 letras → datos/memoria.json
@@ -27,6 +31,7 @@ datos/pinguinos.json              342 pingüinos de la estación Palmer
 programas/                        los programas en Python que cita el texto
 herramientas/comprueba-motor.mjs  ¿da el navegador lo mismo que Python? También por dentro: cabezas, bloques y piezas
 herramientas/repartos.mjs         cómo corta unos ejemplos un modelo comercial → datos/repartos.json
+herramientas/cuenta-quijote.mjs   cuántas fichas tiene el Quijote
 herramientas/vista.py             una vista previa en una sola página
 comprobaciones/                   lo que afirman el texto y los solucionarios, calculado
 ```
@@ -38,7 +43,11 @@ pip install torch
 python3 modelo/entrena.py && python3 modelo/exporta.py && node herramientas/comprueba-motor.mjs
 python3 modelo/fichas.py && python3 modelo/vectores.py
 python3 modelo/etapas.py /tmp/copias && python3 modelo/tamanos.py /tmp/tamanos      # vuelven a entrenar: alrededor de una hora
-npm i --no-save gpt-tokenizer@4.1.2 && node herramientas/repartos.mjs
+python3 modelo/responde.py && python3 modelo/responde.py --prudente && python3 modelo/responde.py --desde-cero      # media hora larga
+python3 modelo/responde.py 600 --corto && python3 modelo/responde.py 500 --corto && for a in 24 48 96; do cp /tmp/tamanos/$a/5000.pt modelo/tamanos-$a.pt; done
+python3 modelo/premia.py && python3 modelo/exporta.py responde && python3 modelo/exporta.py prudente && python3 modelo/examina.py
+python3 comprobaciones/parte3.py > comprobaciones/parte3.txt
+npm i --no-save gpt-tokenizer@4.1.2 && node herramientas/repartos.mjs && node herramientas/cuenta-quijote.mjs
 python3 comprobaciones/11.py > comprobaciones/11.txt && python3 comprobaciones/10.py /tmp/copias > comprobaciones/10.txt && python3 comprobaciones/parte2.py > comprobaciones/parte2.txt
 python3 comprobaciones/parte1.py > comprobaciones/parte1.txt && node comprobaciones/redes.mjs > comprobaciones/redes.txt
 ```

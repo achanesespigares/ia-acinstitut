@@ -1,0 +1,79 @@
+[
+ {
+  "paso": 0,
+  "olvida": 1.196,
+  "empieza": 0.0,
+  "acaba": 0.0,
+  "cuantas": 0.0,
+  "reves": 0.0,
+  "plural": 0.0,
+  "quien": 0.0,
+  "llamo": 0.0
+ },
+ {
+  "paso": 100,
+  "olvida": 1.917,
+  "empieza": 0.08,
+  "acaba": 0.325,
+  "cuantas": 0.165,
+  "reves": 0.0,
+  "plural": 0.0,
+  "quien": 0.139,
+  "llamo": 0.0
+ },
+ {
+  "paso": 300,
+  "olvida": 3.044,
+  "empieza": 0.98,
+  "acaba": 0.865,
+  "cuantas": 0.42,
+  "reves": 0.02,
+  "plural": 0.377,
+  "quien": 0.972,
+  "llamo": 0.12
+ },
+ {
+  "paso": 600,
+  "olvida": 4.104,
+  "empieza": 1.0,
+  "acaba": 0.985,
+  "cuantas": 0.74,
+  "reves": 0.31,
+  "plural": 0.802,
+  "quien": 1.0,
+  "llamo": 0.75
+ },
+ {
+  "paso": 1000,
+  "olvida": 4.866,
+  "empieza": 1.0,
+  "acaba": 1.0,
+  "cuantas": 0.895,
+  "reves": 0.735,
+  "plural": 0.901,
+  "quien": 1.0,
+  "llamo": 0.93
+ },
+ {
+  "paso": 2000,
+  "olvida": 5.352,
+  "empieza": 1.0,
+  "acaba": 0.995,
+  "cuantas": 0.995,
+  "reves": 0.97,
+  "plural": 0.932,
+  "quien": 1.0,
+  "llamo": 0.98
+ },
+ {
+  "paso": 3000,
+  "olvida": 5.624,
+  "empieza": 1.0,
+  "acaba": 1.0,
+  "cuantas": 1.0,
+  "reves": 0.985,
+  "plural": 0.988,
+  "quien": 1.0,
+  "llamo": 0.99
+ }
+]
