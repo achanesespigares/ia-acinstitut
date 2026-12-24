@@ -1,0 +1,19 @@
+== 3 · programa 1 (cambia cada vez): a a e a a a a a a a
+cien mil rifas: {'a': 60.2, 'e': 29.7, 'u': 10.2}
+== 4 · programa 2
+0.5 [0.78, 0.2, 0.02]
+1 [0.6, 0.3, 0.1]
+2 [0.47, 0.33, 0.19]
+a mano, T = 1/2: [36, 9, 1] de 46 → 78.3 % 19.6 % 2.2 %
+notas y exponencial dan lo mismo: 78.3 % 19.6 % 2.2 %
+== ejercicio 1: 0,62 cae en e (de 0,50 a 0,80); 0,97 en u (de 0,95 a 1)
+== ejercicio 2 · 80 y 20: T = 1/2 → 94.1 % 5.9 % · T = 2 → 66.7 % 33.3 %
+== ejercicio 4 · ninguna rara en 50 letras: 36.4 % · alguna: 63.6 % · alguna en 120: 91.1 %
+== ejercicio 8 · 50, 30 y 15 de 95 → 52.6 % 31.6 % 15.8 %
+== 1 · en texto que no ha visto, cuánto le da de media a su favorita, según cuántas letras de la palabra lleva leídas
+{0: '24 %', 1: '59 %', 2: '67 %', 3: '75 %', 4: '82 %', 5: '80 %', 6: '81 %'} letras medidas: 33776
+'El caballero entró en la vent' → 'a' 76.3 % · 'e' 22.0 % · 'u' 1.1 %
+'Don Quijote de la Manch' → 'a' 99.6 % · 'u' 0.1 % · 'ó' 0.1 %
+'Don Quijote de la Mancha ' → 'P' 12.8 % · 'y' 9.4 % · 'M' 6.8 %
+'Sancho Pan' → 'z' 100.0 % · 'c' 0.0 % · 'd' 0.0 %
+letras distintas: 75 · parámetros: 1857867

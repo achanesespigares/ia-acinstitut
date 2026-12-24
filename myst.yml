@@ -1,0 +1,42 @@
+# Mirar y ver · IA · cómo piensa un modelo · AC Institut
+# Jupyter Book 2 (motor MyST). Construir:  npx myst build --html
+version: 1
+project:
+  id: ia-acinstitut
+  title: Mirar y ver · IA
+  subtitle: cómo piensa un modelo
+  authors:
+    - name: Antonio Chanes Espigares
+  license: CC-BY-NC-ND-4.0
+  github: https://github.com/achanesespigares/ia-acinstitut
+  exclude:
+    - herramientas/**
+    - vista/**
+    - README.md
+    - node_modules/**
+    - historias/**
+    - programas/**
+    - modelo/**
+    - textos/**
+    - comprobaciones/**
+  toc:
+    - file: index.md
+    - title: Parte II · Un modelo de lenguaje
+      children:
+        - file: capitulos/11-elegir.md
+site:
+  template: book-theme
+  # Vuelta al hub (regla hub ↔ satélites de antonychanes.com), como en los otros libros de la colección.
+  nav:
+    - title: antonychanes.com
+      url: https://antonychanes.com
+  options:
+    # La vuelta al hub se abre en la misma pestaña (sin icono de enlace externo).
+    internal_domains: antonychanes.com
+    # Logo de AC Institut (marca 0.4.0, copia de ac-institut/marca/svg; no se redibuja), como en los otros libros
+    logo: estilo/acinstitut-linea.svg
+    logo_dark: estilo/acinstitut-linea-blanco.svg
+    logo_text: IA
+    favicon: estilo/favicon.ico
+    style: estilo/ac-institut.css
+    folders: true

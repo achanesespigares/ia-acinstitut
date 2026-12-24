@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Si usas este libro, cítalo así."
+title: "Mirar y ver · IA · cómo piensa un modelo"
+type: software
+authors:
+  - family-names: "Chanes Espigares"
+    given-names: "Antonio"
+license: CC-BY-NC-ND-4.0
+repository-code: "https://github.com/achanesespigares/ia-acinstitut"
+keywords: ["inteligencia artificial", "modelos de lenguaje", "aprendizaje automático", "Python", "educación", "visualización", "Jupyter Book"]
