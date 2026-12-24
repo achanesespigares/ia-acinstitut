@@ -1,0 +1,165 @@
+{
+ "letras": 10000,
+ "parametros": 622539,
+ "historia": [
+  {
+   "paso": 0,
+   "aprende": 4.3396,
+   "guarda": 4.3352
+  },
+  {
+   "paso": 50,
+   "aprende": 2.2946,
+   "guarda": 2.4259
+  },
+  {
+   "paso": 100,
+   "aprende": 2.1623,
+   "guarda": 2.3695
+  },
+  {
+   "paso": 150,
+   "aprende": 2.0642,
+   "guarda": 2.3428
+  },
+  {
+   "paso": 200,
+   "aprende": 1.9097,
+   "guarda": 2.3319
+  },
+  {
+   "paso": 250,
+   "aprende": 1.7106,
+   "guarda": 2.3601
+  },
+  {
+   "paso": 300,
+   "aprende": 1.4691,
+   "guarda": 2.428
+  },
+  {
+   "paso": 350,
+   "aprende": 1.1629,
+   "guarda": 2.5659
+  },
+  {
+   "paso": 400,
+   "aprende": 0.8734,
+   "guarda": 2.8181
+  },
+  {
+   "paso": 450,
+   "aprende": 0.653,
+   "guarda": 3.0192
+  },
+  {
+   "paso": 500,
+   "aprende": 0.5042,
+   "guarda": 3.2422
+  },
+  {
+   "paso": 550,
+   "aprende": 0.4289,
+   "guarda": 3.3882
+  },
+  {
+   "paso": 600,
+   "aprende": 0.361,
+   "guarda": 3.5664
+  },
+  {
+   "paso": 650,
+   "aprende": 0.3613,
+   "guarda": 3.6565
+  },
+  {
+   "paso": 700,
+   "aprende": 0.3172,
+   "guarda": 3.7112
+  },
+  {
+   "paso": 750,
+   "aprende": 0.2923,
+   "guarda": 3.8393
+  },
+  {
+   "paso": 800,
+   "aprende": 0.272,
+   "guarda": 3.8556
+  },
+  {
+   "paso": 850,
+   "aprende": 0.2703,
+   "guarda": 3.9237
+  },
+  {
+   "paso": 900,
+   "aprende": 0.2662,
+   "guarda": 3.9359
+  },
+  {
+   "paso": 950,
+   "aprende": 0.2588,
+   "guarda": 4.1585
+  },
+  {
+   "paso": 1000,
+   "aprende": 0.2382,
+   "guarda": 4.0648
+  },
+  {
+   "paso": 1050,
+   "aprende": 0.2432,
+   "guarda": 4.2151
+  },
+  {
+   "paso": 1100,
+   "aprende": 0.2353,
+   "guarda": 4.2087
+  },
+  {
+   "paso": 1150,
+   "aprende": 0.2282,
+   "guarda": 4.4519
+  },
+  {
+   "paso": 1200,
+   "aprende": 0.2222,
+   "guarda": 4.3271
+  },
+  {
+   "paso": 1250,
+   "aprende": 0.2168,
+   "guarda": 4.4313
+  },
+  {
+   "paso": 1300,
+   "aprende": 0.2103,
+   "guarda": 4.3762
+  },
+  {
+   "paso": 1350,
+   "aprende": 0.225,
+   "guarda": 4.5245
+  },
+  {
+   "paso": 1400,
+   "aprende": 0.2128,
+   "guarda": 4.4826
+  },
+  {
+   "paso": 1450,
+   "aprende": 0.1948,
+   "guarda": 4.5443
+  },
+  {
+   "paso": 1500,
+   "aprende": 0.1991,
+   "guarda": 4.5921
+  }
+ ],
+ "principio": "En un lugar de la Mancha",
+ "escribe": "En un lugar de la Mancha, el cual me mandó que me presentase y peligros donde, acabándolos, cobrase eterno nombre y fama. Imaginábase el pobre ya coronado por el valor de su brazo, por lo menos, del imperio de Trapisonda; y asencaba en allende robó aquel ídolo de Mahoma que era todo de oro, según dice su historia. Diera él, por dar una mano de coces al traidor de Galalas, pues, sus armas, hecho del morrión celada, puesto",
+ "iguales": 26,
+ "otro": "La princesa le contestó que nien los augar la ventierdo, como  la sus ginombresuento, amás cuando ho— tenombre de Quijada, o Quesada, que en en est"
+}

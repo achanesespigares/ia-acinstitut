@@ -21,6 +21,14 @@ project:
     - comprobaciones/**
   toc:
     - file: index.md
+    - file: capitulos/00-como-leer.md
+    - title: Parte I · Aprender de los datos
+      children:
+        - file: capitulos/01-modelo.md
+        - file: capitulos/02-recta.md
+        - file: capitulos/03-neurona.md
+        - file: capitulos/04-red.md
+        - file: capitulos/05-memorizar.md
     - title: Parte II · Un modelo de lenguaje
       children:
         - file: capitulos/11-elegir.md

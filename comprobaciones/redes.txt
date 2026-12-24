@@ -1,0 +1,13 @@
+Adelia o Papúa, solo largo: 14 fallos de 274 · pesos por mm 1.21 0.00
+Adelia o Papúa, solo alto: 15 fallos de 274 · pesos por mm 0.00 -3.07
+Adelia o Papúa, las dos: 0 fallos de 274 · pesos por mm 1.46 -3.28
+1 en medio: 214 214 214 235 214 214 235 235 235 168 → 0 de 10
+2 en medio: 240 240 262 240 240 240 240 240 262 262 → 3 de 10
+3 en medio: 260 260 260 260 260 259 260 260 216 254 → 9 de 10
+6 en medio: 260 259 259 261 256 256 257 263 259 257 → 10 de 10
+a mano: un escalón 240 · tres 264 3.70 4.50 5.00
+cifras que falla la red: 5→3 3→8 4→7 9→5 8→5 7→9 8→1 5→9
+grado 1 los doce 254 g · los otros 293 343 g
+grado 3 los doce 231 g · los otros 293 333 g
+grado 7 los doce 90 g · los otros 293 399 g
+grado 11 los doce 0 g · los otros 293 6732 g

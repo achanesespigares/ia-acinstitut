@@ -1,0 +1,41 @@
+== 1
+pingüinos 342 aletas de 172.0 a 231.0 masa media 4202.0 mediana 4050.0
+decir siempre la media: 676.4 · siempre la mediana: 666.4
+recta de mínimos cuadrados: pendiente 49.69 altura en 200 4156.3 error medio 313.0
+con 50 y 4150: 312.3 ; con 50 y 3500: 664.8
+con aletas de 60, 100, 116,3 y 260: [-2800, -812, 0, 7137]
+tres pingüinos: [['A', 'm', 39.1, 18.7, 181, 3750], ['A', 'h', 36.7, 19.3, 193, 3450], ['P', 'm', 45.2, 15.8, 215, 5300]] aletas de 200: [np.int64(3400), np.int64(3800), np.int64(3975), np.int64(4050)]
+sexo y especie, medianas: {'hA': (3400, 73), 'mA': (4000, 73), 'hB': (3550, 34), 'mB': (3950, 34), 'hP': (4700, 58), 'mP': (5500, 61)}
+== 2
+solo pendiente: E(0) 0.6433 E(0,01) 0.6238 cambio por unidad -1.948 derivada -1.967
+E(1) 0.6558 E(1,01) 0.6759
+desde 0,0: 18.296 mínimo 0.1545
+  paso 0.01 tras 10 y 40: ['11.96', '3.559']
+  paso 0.1 tras 10 y 40: ['0.3544', '0.1545']
+  paso 0.45 tras 10 y 40: ['0.1681', '0.1545']
+  paso 0.6 tras 10 y 40: ['1050', '3.374e+11']
+ej: E = v², paso 0,1: [4.0, 3.2, 2.56]
+    paso 1,1: [-6.0, 7.2, -8.64]
+    paso 0,5: [0.0, 0.0]
+fórmula cerrada 0.4969
+== 3
+postre: 0.8000000000000007 0.69
+{-6: 0.2, -4: 1.8, -2: 11.9, 0: 50.0, 2: 88.1, 4: 98.2, 6: 99.8}
+ej 1: -1.0 0.269
+== 4 · machos según la masa
+333 con sexo; [(3.2, 12, 26), (3.6, 42, 38), (4.0, 91, 22), (4.4, 55, 20), (4.8, 12, 16), (5.2, 86, 14), (5.4, 100, 17)]
+el mejor corte: (241, 3700)
+pesos de 64-16-10: 1210 · de 3 en medio: 10 · de 64-32-10: 2410
+== 5
+memoria: parámetros 622539 mejor en lo no leído {'paso': 200, 'aprende': 1.9097, 'guarda': 2.3319} final {'paso': 1500, 'aprende': 0.1991, 'guarda': 4.5921}
+de 424 letras, 414 están copiadas en trozos de 25 o más seguidas
+trozo más largo:  y peligros donde, acabándolos, cobrase eterno nombre y fama. Imaginábase el pobre ya coronado por el valor de su brazo, por lo menos, del imperio de Trapisonda; y as
+con un principio que no ha leído: La princesa le contestó que nien los augar la ventierdo, como  la sus ginombresuento, amás cuando ho— tenombre de Quijada, o Quesada, que en en est
+palabras de ese texto que no están en el Quijote: ['augar', 'ventierdo', 'ginombresuento', 'tenombre']
+el del libro: letras 2088950 {'paso': 5000, 'aprende': 1.147, 'guarda': 1.2037}
+probabilidad media de la letra buena: [0.819, 0.01, 0.318, 0.3] a ciegas 0.0133
+tabla de cifras: [{'ejemplos': 20, 'vistas': 1.0, 'nuevas': 0.6022}, {'ejemplos': 50, 'vistas': 1.0, 'nuevas': 0.8056}, {'ejemplos': 100, 'vistas': 1.0, 'nuevas': 0.8783}, {'ejemplos': 200, 'vistas': 1.0, 'nuevas': 0.9178}, {'ejemplos': 500, 'vistas': 0.9996, 'nuevas': 0.9589}, {'ejemplos': 1437, 'vistas': 1.0, 'nuevas': 0.9794}]
+== 01-modelo → 3650 4900
+== 02-recta → 49.7 g por milímetro; 4156 g con 200 mm
+== 03-neurona → 0.69
+== 04-cifras → lo que ha visto: 0.999 | lo que no:       0.972
