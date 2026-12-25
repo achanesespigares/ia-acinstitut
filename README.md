@@ -60,6 +60,12 @@ python3 comprobaciones/11.py > comprobaciones/11.txt && python3 comprobaciones/1
 python3 comprobaciones/parte1.py > comprobaciones/parte1.txt && node comprobaciones/redes.mjs > comprobaciones/redes.txt
 ```
 
+## Versiones
+
+Cada versión numerada se publica como *release* y queda archivada en Zenodo con su DOI. Guarda también el cuaderno vivo tal como estaba ese día. Antes de cada una se cambian `version` y la fecha en `CITATION.cff`, y `version` en `.zenodo.json` y en `package.json`. Las revisiones mensuales no llevan número: su fecha está en `datos/vivo/`.
+
+## Datos y licencia
+
 Datos: pingüinos de la estación Palmer (Horst, Hill y Gorman, *palmerpenguins*, CC0); cifras escritas a mano (E. Alpaydin y C. Kaynak, [UCI](https://archive.ics.uci.edu/dataset/80/optical+recognition+of+handwritten+digits), CC BY 4.0).
 
-[CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es). Los programas escritos para el libro pueden copiarse, modificarse y compartirse libremente para aprender o enseñar. © Antonio Chanes Espigares · AC Institut.
+[CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es), con el texto completo en `LICENSE`. Los programas escritos para el libro pueden copiarse, modificarse y compartirse libremente para aprender o enseñar. © Antonio Chanes Espigares · AC Institut.

@@ -5,6 +5,20 @@ type: software
 authors:
   - family-names: "Chanes Espigares"
     given-names: "Antonio"
+version: 0.1.0
+date-released: 2026-12-25
 license: CC-BY-NC-ND-4.0
+url: "https://ia.antonychanes.com"
 repository-code: "https://github.com/achanesespigares/ia-acinstitut"
 keywords: ["inteligencia artificial", "modelos de lenguaje", "aprendizaje automático", "Python", "educación", "visualización", "Jupyter Book"]
+preferred-citation:
+  type: book
+  title: "Mirar y ver · IA · cómo piensa un modelo"
+  authors:
+    - family-names: "Chanes Espigares"
+      given-names: "Antonio"
+  publisher:
+    name: "AC Institut"
+  year: 2026
+  version: 0.1.0
+  url: "https://ia.antonychanes.com"

@@ -1,0 +1,31 @@
+{
+  "title": "Mirar y ver · IA · cómo piensa un modelo",
+  "upload_type": "publication",
+  "publication_type": "book",
+  "version": "0.1.0",
+  "language": "spa",
+  "access_right": "open",
+  "license": "cc-by-nc-nd-4.0",
+  "creators": [
+    {
+      "name": "Chanes Espigares, Antonio"
+    }
+  ],
+  "imprint_publisher": "AC Institut",
+  "description": "<p>Libro de inteligencia artificial en español: qué hace por dentro un modelo de lenguaje, construido desde cero. Son 25 capítulos en cinco partes, con dos rutas: la base y «A fondo». No hace falta saber programar. En sus páginas funcionan modelos de verdad, dentro del navegador de quien lee; el principal es un transformer de 1 857 867 parámetros entrenado con el Quijote.</p><p>La parte V es un cuaderno vivo de modelos, herramientas y normas. Esta versión lo guarda como estaba el 25 de diciembre de 2026. El de la web se sigue revisando.</p><p>Se lee en <a href=\"https://ia.antonychanes.com\">ia.antonychanes.com</a>. Esta copia guarda el texto, los visualizadores, los datos, los modelos entrenados y los programas con los que se construye. Forma parte de la colección «Mirar y ver», de AC Institut.</p><p>Los programas escritos para el libro pueden copiarse, modificarse y compartirse libremente para aprender o enseñar. Lo que no es del autor conserva sus condiciones: el Quijote (dominio público), los pingüinos de la estación Palmer (Horst, Hill y Gorman, CC0) y las cifras escritas a mano de E. Alpaydin y C. Kaynak (UCI, CC BY 4.0).</p>",
+  "keywords": [
+    "inteligencia artificial",
+    "modelos de lenguaje",
+    "aprendizaje automático",
+    "Python",
+    "educación",
+    "visualización",
+    "Jupyter Book"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://ia.antonychanes.com",
+      "relation": "isSourceOf"
+    }
+  ]
+}
