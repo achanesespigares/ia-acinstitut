@@ -1,5 +1,7 @@
 # Mirar y ver · IA · cómo piensa un modelo
 
+[![DOI](https://zenodo.org/badge/github/1510484073.svg)](https://doi.org/10.5281/zenodo.25640930)
+
 Libro de inteligencia artificial de la colección «Mirar y ver» (AC Institut): Jupyter Book 2 (motor MyST), dos rutas (base y «A fondo») y publicación en GitHub Pages, en <https://ia.antonychanes.com>.
 
 Está entero: 25 capítulos en cinco partes. La V es un cuaderno vivo, y sus datos están en `datos/vivo/`.
@@ -59,6 +61,12 @@ npm i --no-save gpt-tokenizer@4.1.2 && node herramientas/repartos.mjs && node he
 python3 comprobaciones/11.py > comprobaciones/11.txt && python3 comprobaciones/10.py /tmp/copias > comprobaciones/10.txt && python3 comprobaciones/parte2.py > comprobaciones/parte2.txt
 python3 comprobaciones/parte1.py > comprobaciones/parte1.txt && node comprobaciones/redes.mjs > comprobaciones/redes.txt
 ```
+
+## Cómo citarlo
+
+Chanes Espigares, A. (2026). *Mirar y ver · IA · cómo piensa un modelo* (versión 0.1.0). AC Institut. <https://doi.org/10.5281/zenodo.25640931>
+
+Ese DOI lleva siempre a la 0.1.0. Para recomendar el libro en general, usa <https://doi.org/10.5281/zenodo.25640930>, que lleva a la última versión.
 
 ## Versiones
 
