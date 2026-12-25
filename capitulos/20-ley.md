@@ -131,7 +131,7 @@ No todo se aplica desde el mismo día. En julio de 2026, [otro reglamento](https
 | **2 de diciembre de 2027** | El **alto riesgo** de la lista: educación, empleo, servicios esenciales… |
 | 2 de agosto de 2028 | El alto riesgo dentro de productos, como un ascensor o un juguete |
 
-Además, quien ofrece o usa IA en su trabajo tiene que tomar medidas para que **su gente la entienda**. En España hay un proyecto de ley propio en el Congreso desde junio de 2026. A esta fecha no hemos encontrado que se haya aprobado.
+Además, quien ofrece o usa IA en su trabajo tiene que tomar medidas para que **su gente la entienda**. España no tiene una ley propia de IA: había un proyecto en el Congreso, y [caducó el 6 de octubre de 2026](https://www.congreso.es/es/proyectos-de-ley?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=121%2F000096) al disolverse las Cortes. El reglamento europeo se aplica igual, sin esperar a ninguna ley española.
 :::
 
 Esta ley no es la única. La de **protección de datos** se aplica desde antes y a todo: también a pegar un nombre en un chat. En España, además, un menor solo puede dar permiso para usar sus datos **a partir de los 14 años**; antes, lo dan sus padres.
