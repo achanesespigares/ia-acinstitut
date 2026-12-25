@@ -4,7 +4,8 @@
 // Para mirarlo por dentro (capítulos 8 y 9):  M.cinta({ mira: true })  deja en c.mirada[bloque][cabeza] cuánto ha mirado a cada letra;
 //   M.cinta({ capas: true })  deja en c.dicen lo que diría si parase al entrar o tras cada bloque;
 //   M.cinta({ apaga: ["1.6", "mirar2", "pensar4", "lugar"] })  trabaja sin esas piezas (cabeza 6 del bloque 1, mirar del bloque 2…).
-// Hay tres modelos con las mismas piezas:  trae()  el del Quijote;  trae("responde")  y  trae("prudente"),  los de la parte III.
+// Hay cuatro modelos con las mismas piezas:  trae()  el del Quijote;  trae("responde")  y  trae("prudente"),  los de la parte III;
+//   y  trae("lector"),  el que lee notas y pide herramientas (capítulos 18 y 19):  for await (const p of trabaja(M, "¿…?", { B: notas })) …
 const AQUI = import.meta.url, PROMESAS = {};
 export function trae(nombre = "quijote", base = new URL("../datos/modelo/", AQUI)) {
   return PROMESAS[nombre] ||= (async () => {
@@ -75,6 +76,23 @@ export async function* habla(M, texto, { T = 0, azar = dado(7), tope = 60, sigue
   for (const x of texto) { if (!(x in M.num)) continue; p = c.lee(M.num[x]); if (++n % 24 === 0) { await espera(); if (!sigue()) return; } }
   while (s.length < tope && c.largo < M.contexto) { const q = reparte(p, T || 1), i = T ? sortea(q, azar()) : q.indexOf(Math.max(...q)); segura *= q[i]; if (M.abc[i] === "\n") { yield { texto: s, segura, fin: true }; return; } s += M.abc[i]; p = c.lee(i); yield { texto: s, segura, fin: false }; await espera(); if (!sigue()) return; }
   yield { texto: s, segura, fin: true, cortado: true };
+}
+// Buscar notas por palabras, como modelo/lector.py: cuentan las palabras compartidas, y más cuanto más raras
+const VACIAS = new Set("el la los las un una unos unas de del en es al a y que se su por con para esta quien cual donde cuando como cuantas letras tiene".split(" "));
+export const claves = s => (s.toLowerCase().normalize("NFD").replace(/n\u0303/g, "ñ").replace(/\p{Mn}/gu, "").match(/[a-zñ]+/g) || []).filter(w => !VACIAS.has(w));
+export function puntua(B, q) { const K = B.map(n => new Set(claves(n))), Q = [...new Set(claves(q))]; return B.map((nota, i) => { const son = Q.filter(w => K[i].has(w)); return { nota, i, son, puntos: son.reduce((s, w) => s + Math.log(1 + B.length / K.filter(k => k.has(w)).length), 0) }; }).sort((a, b) => b.puntos - a.puntos || a.i - b.i); }
+export const busca = (B, q, cuantas = 2) => puntua(B, q).filter(x => x.puntos > 0).slice(0, cuantas).map(x => x.nota);
+export const NUM = "cero uno dos tres cuatro cinco seis siete ocho nueve diez once doce trece catorce quince dieciséis diecisiete dieciocho diecinueve veinte".split(" ");
+// El bucle del agente. El modelo solo escribe; si lo que escribe pide una herramienta, la usa el programa y le devuelve una nota
+//   «deja(herramienta, qué)» puede decir que no; «trae(qué)» es lo que se busca. Cada paso sale con quién lo ha hecho.
+export async function* trabaja(M, pregunta, { notas = [], B = [], cuantas = 2, pasos = 6, deja = () => true, trae: busco = q => busca(B, q, cuantas), sigue = () => true } = {}) {
+  let s = notas.map(n => "Nota: " + n + "\n").join("") + "—" + pregunta + "\n—"; yield { quien: "tú", texto: s };
+  for (let k = 0; k < pasos; k++) {
+    let r = null; for await (r of habla(M, s, { tope: 48, sigue })) yield { quien: "modelo", va: true, ...r }; if (!r || !sigue()) return; yield { quien: "modelo", ...r, va: false };
+    const b = /^Busco «(.+)»\.$/.exec(r.texto), c = /^Cuento «(.+)»\.$/.exec(r.texto); if (!b && !c) return;
+    const que = (b || c)[1], si = await deja(b ? "Busco" : "Cuento", que), N = !si ? ["nada."] : b ? await busco(que) : [(NUM[[...que].length] || "muchas") + "."]; if (!N.length) N.push("nada.");
+    const x = N.map(n => "Nota: " + n + "\n").join(""); yield { quien: "programa", hace: b ? "Busco" : "Cuento", que, si, notas: N, texto: x }; s += r.texto + "\n" + x + "—"; if (s.length > M.contexto - 20) { yield { quien: "lleno" }; return; }
+  }
 }
 export function dado(semilla) { let a = semilla >>> 0; return () => { a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
 export function sortea(p, u) { let s = 0, i = 0; for (; i < p.length; i++) { s += p[i]; if (u < s) return i; } while (!p[--i]); return i; }

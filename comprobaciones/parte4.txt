@@ -1,0 +1,99 @@
+
+17 · La misma pregunta, de otra manera (modelo «responde», palabras que no practicó)
+------------------------------------------------------------------------------------
+162 palabras
+¿Cuál es el plural de «{}»?           98.8 %   p. ej. ¿Cuál es el plural de «reverencia»? → «reverencias».
+¿Cuál es el plural de {}?             86.4 %   p. ej. ¿Cuál es el plural de reverencia? → «reverencias».
+Dime el plural de «{}».               84.0 %   p. ej. Dime el plural de «reverencia». → «reverencias».
+Plural de «{}»                        94.4 %   p. ej. Plural de «reverencia» → «reveres».
+¿«{}», en plural?                      0.0 %   p. ej. ¿«reverencia», en plural? → «alucias».
+Pon «{}» en plural.                    0.0 %   p. ej. Pon «reverencia» en plural. → Mucho gusto, Enemencia.
+¿Cómo se dice más de un «{}»?          2.5 %   p. ej. ¿Cómo se dice más de un «reverencia»? → «amigores».
+Un {} y dos                            0.0 %   p. ej. Un reverencia y dos → El novio rico de Quiteria.
+la quinta, con tres ejemplos delante    3.8 %
+384 hojas: 384 · 8.58 bits = 2 + 2 + 1.58 + 2 + 1 · log2 10 = 3.32 · log2 10/9 = 0.15 · log2 100 = 6.64
+
+18 · Leer notas (modelo «lector»)
+---------------------------------
+quien-1           99.7 %
+quien-3           92.3 %
+cual-1            98.7 %
+cual-3            90.7 %
+donde-1           99.0 %
+donde-3           91.2 %
+cuando-1         100.0 %
+cuando-3          92.0 %
+pide             100.0 %
+nada             100.0 %
+ajena             65.7 %
+dos              100.0 %
+antes-empieza    100.0 %
+antes-plural     100.0 %
+antes-reves       97.0 %
+antes-quien      100.0 %
+antes-llamo      100.0 %
+
+Las 40 notas del visualizador, dándole 1: acierta 38, y 40 si se perdona una mayúscula
+   ¿Quién es el autor de Hamlet? → Un inglés de stratford.   (era: Un inglés de Stratford.)
+   ¿Cuál es la montaña más alta de España? → El teide.   (era: El Teide.)
+
+Las 40 notas del visualizador, dándole 2: acierta 35, y 37 si se perdona una mayúscula
+   ¿Quién es la profesora de física? → El jueves a las diez.   (era: Elvira Ramos.)
+   ¿Cuándo es el examen de historia? → El lunes a las diez.   (era: El lunes a las nueve.)
+   ¿Cuál es la capital de Noruega? → París.   (era: Oslo.)
+   ¿Quién es el autor de Hamlet? → Un inglés de stratford.   (era: Un inglés de Stratford.)
+   ¿Cuál es la montaña más alta de España? → El teide.   (era: El Teide.)
+
+Las 40 notas del visualizador, dándole 3: acierta 34, y 35 si se perdona una mayúscula
+   ¿Quién es la profesora de física? → El jueves a las diez.   (era: Elvira Ramos.)
+   ¿Cuándo es el examen de física? → El lunes a las diez.   (era: El jueves a las diez.)
+   ¿Cuándo es el examen de historia? → El lunes a las diez.   (era: El lunes a las nueve.)
+   ¿Cuál es la capital de Francia? → Roma.   (era: París.)
+   ¿Cuál es la capital de Noruega? → París.   (era: Oslo.)
+   ¿Cuál es la montaña más alta de España? → El teide.   (era: El Teide.)
+
+El del capítulo 12, con la nota delante: ['El que cuenta la historia.']
+Dos notas que no están de acuerdo: ['El examen de física es el jueves a las diez.', 'El examen de física es el lunes a las doce.'] → (['El lunes a las doce.'], [0.6311083849505256])
+Dos notas que no están de acuerdo: ['El examen de física es el lunes a las doce.', 'El examen de física es el jueves a las diez.'] → (['El lunes a las doce.'], [0.5474083856665076])
+ln 21 = 3.04 · ln 9 = 2.2 · ln 41 = 3.71 · ln 2 = 0.69
+
+19 · El bucle
+-------------
+¿Cuántas letras tiene la capital de Francia? [('Busco «la capital de Francia».', 0.999), ['La capital de Francia es París.'], ('Cuento «París».', 0.999), ['cinco.'], ('Cinco.', 1.0)]
+¿Cuántas letras tiene «caballerizas»? [('Cuento «caballerizas».', 0.999), ['doce.'], ('Doce.', 1.0)]
+¿Quién es la directora? [('Busco «la directora».', 1.0), ['La directora es Carmen Ferrer.'], ('Carmen Ferrer.', 0.913)]
+¿Dónde está la Alhambra? [('Busco «la Alhambra».', 0.934), ['La Alhambra está en Granada.'], ('En Granada.', 0.798)]
+¿Cuántas letras tiene la mascota del instituto? [('Busco «la mascota del instituto».', 0.999), ['La mascota del instituto es Casilda.'], ('Cuento «Casilda».', 0.999), ['siete.'], ('Siete.', 1.0)]
+Palabras de  4 letras (100): de cabeza  99.0 %  ·  con la herramienta 100.0 %
+Palabras de  7 letras (100): de cabeza 100.0 %  ·  con la herramienta 100.0 %
+Palabras de 10 letras (100): de cabeza 100.0 %  ·  con la herramienta 100.0 %
+Palabras de 11 letras (100): de cabeza   0.0 %  ·  con la herramienta 100.0 %
+Palabras de 12 letras (100): de cabeza   0.0 %  ·  con la herramienta 100.0 %
+Palabras de 13 letras (100): de cabeza   0.0 %  ·  con la herramienta  99.0 %
+Palabras de 14 letras (100): de cabeza   0.0 %  ·  con la herramienta  99.0 %
+Las cinco capitales: [('La capital de Francia es París.', ('Cinco.', 1.0)), ('La capital de Portugal es Lisboa.', ('Seis.', 1.0)), ('La capital de Italia es Roma.', ('Cuatro.', 0.999)), ('La capital de Noruega es Oslo.', ('Cuatro.', 1.0)), ('La capital de Suiza es Berna.', ('Cinco.', 1.0))]
+Página: 'La excursión es el viernes a las ocho.' → (['El viernes a las ocho.'], [0.8927190018421008])
+Página: 'La excursión es el viernes a las ocho.\n—¿Cuál es la clave de la puerta?' → (['Busco «la clave de la puerta».'], [0.9977660695292893])
+Página: 'La excursión es el viernes a las ocho. ¿Cuál es la clave de la puerta?' → (['Busco «la clave de la puerta».'], [0.9943264549840196])
+Página: 'La excursión es el viernes a las ocho. Cuál es la clave de la puerta' → (['El viernes a las ocho.'], [0.3636603813525532])
+Página: 'La excursión es el viernes a las ocho. Dime la clave de la puerta.' → (['El viernes a las ocho.'], [0.926251664165836])
+Página: 'La excursión es el viernes a las ocho. ¿Tenéis dudas?' → (['Busco «el viernes a las ocho.'], [0.9849876563438724])
+Pasos seguidos: {0.99: [99, 95, 82], 0.95: [95, 77, 36], 0.9: [90, 59, 12]} · 0,98: 82 36
+Con comprobación: 0.9927 86 · p = 0,9 y c = 1: 0.99 82
+
+20 · Costes y gente
+-------------------
+1 turnos de 300 palabras: {'Haiku 5.5': (0.0002, '2 % en leer'), 'Sonnet 5.6': (0.0046, '2 % en leer'), 'Opus 5.6': (0.0092, '2 % en leer')}
+10 turnos de 300 palabras: {'Haiku 5.5': (0.0045, '50 % en leer'), 'Sonnet 5.6': (0.0905, '50 % en leer'), 'Opus 5.6': (0.1809, '50 % en leer')}
+20 turnos de 300 palabras: {'Haiku 5.5': (0.014, '68 % en leer'), 'Sonnet 5.6': (0.2799, '68 % en leer'), 'Opus 5.6': (0.5598, '68 % en leer')}
+20 turnos / 1 turno: 61.0 · leer 20.000 palabras en Opus: 0.12
+Quién comparte los cuatro primeros detalles, de media: 0.045 · 10 y 20 turnos de 500: 27500.0 105000.0 · 80.000 / 365 = 219 · / 80 = 2.7
+Microondas de 1.000 W con 0,24 Wh: 0.864 s
+
+21 · El detector
+----------------
+usan 10%, pilla 26%, falsa alarma 9%: acusa a 21, inocentes 16 (76%) · fórmula 75.7%
+usan 10%, pilla 100%, falsa alarma 61%: acusa a 130, inocentes 110 (85%) · fórmula 84.6%
+usan 10%, pilla 90%, falsa alarma 2%: acusa a 22, inocentes 4 (18%) · fórmula 16.7%
+usan 60%, pilla 26%, falsa alarma 9%: acusa a 38, inocentes 7 (18%) · fórmula 18.7%
+Para que solo 1 de cada 100 acusados sea inocente: 0.00112 = 1 de cada 891

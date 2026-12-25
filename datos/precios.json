@@ -1,0 +1,3 @@
+{"fecha":"25 de diciembre de 2026","fuente":"https://platform.claude.com/docs/en/about-claude/pricing","fichasPorPalabra":1.5,
+"nota":"Dólares por millón de fichas, sin impuestos. 1,5 fichas por palabra: medido con o200k_base sobre los 17 primeros capítulos de este libro (26.700 palabras, 39.807 fichas).",
+"modelos":[{"nombre":"Haiku 5.5","entra":0.10,"sale":0.50,"largo":{"desde":100000,"entra":0.50,"sale":2.50}},{"nombre":"Sonnet 5.6","entra":2,"sale":10},{"nombre":"Opus 5.6","entra":4,"sale":20}]}
