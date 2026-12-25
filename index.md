@@ -9,10 +9,10 @@ Un modelo de lenguaje hace una sola cosa: decir qué cree que viene después. Es
 {}
 ```
 
-:::{note} En marcha
-Ya se pueden leer las cuatro primeras partes: del [capítulo 1](capitulos/01-modelo.md) al [21](capitulos/21-aula.md). Serán 25 capítulos, en cinco partes.
+:::{note} El libro está entero
+Son 25 capítulos, en cinco partes. Las cuatro primeras cuentan lo que no caduca, y lo poco que cambia lleva su fecha. La quinta es un **cuaderno vivo**: se revisa cada mes.
 
-Si empiezas de cero: [cómo leer este libro](capitulos/00-como-leer.md).
+Si empiezas de cero: [cómo leer este libro](capitulos/00-como-leer.md). Si tienes prisa: [el libro en veinticinco frases](#frases).
 :::
 
 | Parte | De qué trata |

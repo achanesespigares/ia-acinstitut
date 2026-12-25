@@ -1,0 +1,31 @@
+{
+ "fecha": "2026-12-25",
+ "dice": "a: la fecha que lleva el modelo en el nombre (en Google, la de salida). b: el día en que deja de contestar a los programas. Solo los que tienen fecha de retirada: no son todos los modelos que hay.",
+ "fuentes": {
+  "anthropic": {"n": "Retiradas de Anthropic", "u": "https://platform.claude.com/docs/en/about-claude/model-deprecations"},
+  "openai": {"n": "Retiradas de OpenAI", "u": "https://developers.openai.com/api/docs/deprecations"},
+  "google": {"n": "Retiradas de Google", "u": "https://ai.google.dev/gemini-api/docs/deprecations"}
+ },
+ "vidas": [
+  {"n": "Claude 3 Opus", "de": "Anthropic", "a": "2024-02-29", "b": "2026-01-05", "f": "anthropic"},
+  {"n": "Claude 3 Haiku", "de": "Anthropic", "a": "2024-03-07", "b": "2026-04-20", "f": "anthropic"},
+  {"n": "Claude 3.7 Sonnet", "de": "Anthropic", "a": "2025-02-19", "b": "2026-02-19", "f": "anthropic"},
+  {"n": "Claude Opus 4", "de": "Anthropic", "a": "2025-05-14", "b": "2026-06-15", "f": "anthropic"},
+  {"n": "Claude Sonnet 4", "de": "Anthropic", "a": "2025-05-14", "b": "2026-06-15", "f": "anthropic"},
+  {"n": "Claude Opus 4.1", "de": "Anthropic", "a": "2025-08-05", "b": "2026-08-05", "f": "anthropic"},
+  {"n": "Claude Sonnet 4.5", "de": "Anthropic", "a": "2025-09-29", "b": "2026-11-30", "f": "anthropic"},
+  {"n": "Claude Opus 4.5", "de": "Anthropic", "a": "2025-11-01", "b": "2027-01-22", "f": "anthropic"},
+  {"n": "Gemini 2.0 Flash", "de": "Google", "a": "2025-02-05", "b": "2026-06-01", "f": "google"},
+  {"n": "Gemini 2.5 Pro", "de": "Google", "a": "2025-06-17", "b": "2026-12-01", "f": "google"},
+  {"n": "Gemini 2.5 Flash", "de": "Google", "a": "2025-06-17", "b": "2026-12-01", "f": "google"},
+  {"n": "Gemini 4 Argon", "de": "Google", "a": "2026-10-13", "b": "2026-12-15", "f": "google"},
+  {"n": "GPT-4", "de": "OpenAI", "a": "2023-06-13", "b": "2026-10-23", "f": "openai"},
+  {"n": "GPT-4 Turbo", "de": "OpenAI", "a": "2024-04-09", "b": "2026-10-23", "f": "openai"},
+  {"n": "GPT-4o mini", "de": "OpenAI", "a": "2024-07-18", "b": "2027-01-14", "f": "openai"},
+  {"n": "GPT-4o", "de": "OpenAI", "a": "2024-08-06", "b": "2027-01-14", "f": "openai"},
+  {"n": "o1", "de": "OpenAI", "a": "2024-12-17", "b": "2026-10-23", "f": "openai"},
+  {"n": "GPT-4.1", "de": "OpenAI", "a": "2025-04-14", "b": "2027-01-14", "f": "openai"},
+  {"n": "o3", "de": "OpenAI", "a": "2025-04-16", "b": "2026-12-11", "f": "openai"},
+  {"n": "GPT-5", "de": "OpenAI", "a": "2025-08-07", "b": "2026-12-11", "f": "openai"}
+ ]
+}

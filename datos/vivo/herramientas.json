@@ -1,0 +1,28 @@
+{
+ "fecha": "2026-12-25",
+ "dice": "desde: edad mínima que ponen sus condiciones, en España. permiso: hasta qué edad piden el de los padres. centro: la activa el centro.",
+ "datos": 14,
+ "fuentes": {
+  "chatgpt": {"n": "Condiciones de ChatGPT", "u": "https://openai.com/policies/eu-terms-of-use/"},
+  "claude": {"n": "Condiciones de Claude", "u": "https://www.anthropic.com/legal/consumer-terms"},
+  "gemini": {"n": "Ayuda de Gemini", "u": "https://support.google.com/gemini/answer/13278668?hl=es"},
+  "cuenta": {"n": "Edad para una cuenta de Google", "u": "https://support.google.com/accounts/answer/1350409?hl=es"},
+  "cuaderno": {"n": "Ayuda de Gemini Notebook", "u": "https://support.google.com/notebooklm/answer/16164461?hl=es"},
+  "copilot": {"n": "Copilot Chat para alumnos", "u": "https://techcommunity.microsoft.com/blog/educationblog/lock-copilot-chat-to-study-and-learn-for-students/4576011"},
+  "vibe": {"n": "Condiciones de Mistral", "u": "https://legal.mistral.ai/terms/eu-consumers-terms-of-service"},
+  "perplexity": {"n": "Condiciones de Perplexity", "u": "https://www.perplexity.ai/hub/legal/terms-of-service"},
+  "ollama": {"n": "Preguntas de Ollama", "u": "https://docs.ollama.com/faq"},
+  "lmstudio": {"n": "LM Studio, sin conexión", "u": "https://lmstudio.ai/docs/app/offline"}
+ },
+ "herramientas": [
+  {"n": "ChatGPT", "de": "OpenAI", "tipo": "Cuenta personal", "que": "Asistente general", "desde": 14, "permiso": 18, "f": "chatgpt", "edad": "La edad mínima de tu país para dar permiso (en España, 14). Hasta los 18, con permiso de tus padres."},
+  {"n": "Claude", "de": "Anthropic", "tipo": "Cuenta personal", "que": "Asistente general", "desde": 18, "f": "claude", "edad": "18 años."},
+  {"n": "Gemini", "de": "Google", "tipo": "Cuenta personal", "que": "Asistente general", "desde": 14, "f": "gemini", "f2": "cuenta", "edad": "La edad de tener cuenta propia de Google: en España, 14. Con un plan de pago, 18."},
+  {"n": "Vibe", "de": "Mistral", "tipo": "Cuenta personal", "que": "Asistente general", "desde": 13, "permiso": 18, "f": "vibe", "edad": "13 años. Si eres menor, con permiso de tus padres donde haga falta."},
+  {"n": "Perplexity", "de": "Perplexity", "tipo": "Cuenta personal", "que": "Buscar en internet y contestar con enlaces", "desde": 18, "f": "perplexity", "edad": "18 años."},
+  {"n": "Copilot Chat", "de": "Microsoft", "tipo": "Cuenta del centro", "que": "Asistente general", "desde": 13, "centro": true, "f": "copilot", "edad": "13 años, si el centro lo activa."},
+  {"n": "Gemini Notebook", "de": "Google", "tipo": "Cuenta del centro", "que": "Contestar con tus documentos y enseñar de dónde sale. Antes se llamaba NotebookLM", "desde": 0, "centro": true, "f": "cuaderno", "edad": "Sin mínimo en las cuentas de centros educativos, si el centro lo activa."},
+  {"n": "LM Studio", "de": "Element Labs", "tipo": "En tu ordenador", "que": "Descargar modelos abiertos y hablar con ellos", "f": "lmstudio", "edad": ""},
+  {"n": "Ollama", "de": "Ollama", "tipo": "En tu ordenador", "que": "Lo mismo, desde la terminal o desde su aplicación", "f": "ollama", "edad": ""}
+ ]
+}

@@ -1,0 +1,22 @@
+22 · modelos
+  Quijote y vídeo: 6 ['Gemini Carbon', 'Gemini Helium', 'Gemini Hydrogen', 'Gemini Neon', 'Muse Glimmer 1.5 30B', 'GPT-6.3 Astra']
+  ejercicio 1, 300 páginas de 300 palabras, imágenes y se descarga: ['Qwen4 35B', 'DeepSeek V4.1 Flash', 'Gemma 4 31B', 'Muse Glimmer 1.5 30B', 'Mistral Large 4']
+  ejercicio 4: 6.0 millones de fichas · 24 $ · 0.6 $
+  por suerte: {'5-1': 0.219, '8-2': 0.109, '9-1': 0.021, '15-5': 0.041, '6-0': 0.031}
+  vidas: 20 modelos, mediana 532 días = 17.5 meses, media 591; más corta ('Gemini 4 Argon', 63), más larga ('GPT-4', 1228)
+  la media sin Gemini 4 Argon: 619
+  la media sin GPT-4: 558
+23 · herramientas
+  la tabla de Google para Gemma 4 (4 y 16 bits): E2B 2,9 y 11,4 · 12B 6,7 y 26,7 · 31B 17,5 y 69,9
+  nuestra cuenta: {'Gemma 4 E2B': (2.9, 11.4), 'Gemma 4 12B': (6.7, 26.7), 'Gemma 4 31B': (17.5, 69.9)}
+  16 GB a 4 bits: caben ['LFM3 1.7B', 'Gemma 4 E2B', 'Gemma 4 12B'], justos []
+  32 GB a 4 bits: caben ['LFM3 1.7B', 'Gemma 4 E2B', 'Gemma 4 12B', 'Muse Glimmer 1.5', 'Gemma 4 31B'], justos []
+  32 GB a 8 bits: caben ['LFM3 1.7B', 'Gemma 4 E2B', 'Gemma 4 12B'], justos []
+  128 GB a 4 bits: caben ['LFM3 1.7B', 'Gemma 4 E2B', 'Gemma 4 12B', 'Muse Glimmer 1.5', 'Gemma 4 31B', 'Mistral 5 Nano'], justos []
+  31B a 4 bits: 18.8 miles de millones de bytes · ejercicio 7: 9.6 y 8.9 GB · ejercicio 8: 5.7% (1 de 17.5) y 236 GB
+24 · normas
+  se aplican el 2026-12-25 : ['Protección de datos', 'Menores y sus datos', 'Lo prohibido', 'Los modelos grandes', 'Avisar', 'Más prohibido', 'La marca invisible'] · faltan: ['Alto riesgo', 'Alto riesgo en productos']
+  ejercicio 7: 24 meses · ejercicio 8: 16 meses
+25 · cambios
+  entradas: 16 · de modelos: 8 · a cualquiera: ['El capítulo 20 decía que había una ley española de', 'Se prohíbe crear imágenes íntimas de alguien sin s', 'En las cuentas de alumnos, un centro puede dejar C', 'Hay que avisar: los chats, y las imágenes, voces y'] · en orden: True
+  0,9 elevado a 1, 6 y 12: [0.9, 0.53, 0.28] · ejercicio 7: 13.5 meses

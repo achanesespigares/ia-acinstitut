@@ -1,0 +1,22 @@
+// calendario.mjs · Mueve la fecha y mira qué normas se aplican ese día (capítulo 24 · libro de IA · AC Institut)
+// Las normas están en datos/vivo/normas.json, con su primer día y su fuente. Directiva: {"titulo":"…","etiqueta":"…","idea":"…","nota":"…"}
+import { esc, md, lee, trae, carga, marco, es, dia, fecha, sello, PROY } from "./base.mjs";
+const CSS = `.ca-f{ display:grid; grid-template-columns:10.5em minmax(0,1fr); gap:2px 16px; padding:10px 12px; border-bottom:1px solid var(--fila); font-size:14.5px; } .ca-f b{ font:600 15px/1.3 var(--titulo); } .ca-f small{ display:block; font:400 13px/1.45 var(--texto); color:var(--sub); } .ca-f .ca-t{ font:600 13px/1.4 var(--titulo); color:var(--acento); } .ca-no .ca-f b{ color:var(--banda); } @container (max-width:560px){ .ca-f{ grid-template-columns:minmax(0,1fr); } } .ca-v{ padding:10px 12px; color:var(--sub); } .ca-h{ font:700 20px/1.2 var(--titulo); }`;
+const INI = 2025, MESES = 48, fin = k => new Date(INI, k + 1, 0), mes = k => new Date(INI, k, 1), falta = (a, b) => { const m = (b.getFullYear() - a.getFullYear()) * 12 + b.getMonth() - a.getMonth() - (b.getDate() < a.getDate() ? 1 : 0), d = Math.ceil((b - a) / 864e5); return d < 45 ? (d === 1 ? "Falta 1 día" : "Faltan " + d + " días") : m < 24 ? "Faltan " + m + " meses" : "Faltan " + es(m / 12, m % 12 ? 1 : 0) + " años"; };
+function monta(D, C, el) {
+  const ya = new Date(), hoy = new Date(ya.getFullYear(), ya.getMonth(), ya.getDate()), kh = Math.max(0, Math.min(MESES - 1, (hoy.getFullYear() - INI) * 12 + hoy.getMonth())); let k = kh, justo = true;
+  const q = marco(el, C, CSS, '<div class="mv-mandos"><label><span class="ca-h" aria-live="polite"></span><output></output><input type="range" min="0" max="' + (MESES - 1) + '" step="1" aria-label="Mes"></label></div><div class="mv-fila"><button type="button" class="mv-b ca-o">Hoy</button><button type="button" class="mv-b ca-a">La siguiente que llega</button>' + PROY + '</div><p class="mv-narr" aria-live="polite"></p><div class="mv-caja"><div class="mv-barra vino"><span>Ya se aplica</span><span class="ca-n"></span></div><div class="ca-s"></div></div><div class="mv-caja ca-no"><div class="mv-barra"><span>Aprobado, y todavía no se aplica</span></div><div class="ca-p"></div></div><div class="mv-caja ca-no"><div class="mv-barra"><span>Ha salido en las noticias, y no es una norma</span></div><div class="ca-r"></div></div>' + sello(D.fecha)), R = q("input");
+  const f = (n, t) => '<div class="ca-f"><b>' + esc(n.corto) + '<small class="ca-t">' + t + "</small></b><span>" + esc(n.que) + '<small><a href="' + esc(n.u) + '" target="_blank" rel="noopener">' + md(n.ley) + "</a> · " + esc(n.donde) + "</small></span></div>", vacio = t => '<p class="ca-v">' + t + "</p>";
+  function ve() {
+    const t = justo ? hoy : fin(k), S = D.normas.filter(n => dia(n.desde) <= t), P = D.normas.filter(n => dia(n.desde) > t), X = D.propuestas.filter(n => dia(n.dia) <= t); R.value = k;
+    q(".ca-h").textContent = justo ? "Hoy, " + fecha(hoy) : "A finales de " + fecha(mes(k), { month: "long", year: "numeric" }); q(".ca-n").textContent = S.length + " de " + D.normas.length;
+    q(".ca-s").innerHTML = [...S].reverse().map(n => f(n, "Desde el " + fecha(n.desde))).join("") || vacio("Nada todavía.");
+    q(".ca-p").innerHTML = P.map(n => f(n, falta(t, dia(n.desde)) + ": " + fecha(n.desde))).join("") || vacio("Nada más con fecha.");
+    q(".ca-r").innerHTML = X.map(n => f(n, n.estado === "propuesta" ? "Propuesta del " + fecha(n.dia) : "Caducó el " + fecha(n.dia))).join("") || vacio("Nada todavía.");
+    const nu = S.filter(n => n.desde.slice(0, 7) === t.getFullYear() + "-" + String(t.getMonth() + 1).padStart(2, "0")).map(n => "«" + n.corto + "»");
+    q(".mv-narr").innerHTML = md(justo ? C.nota : (nu.length ? "**Este mes empieza a aplicarse " + nu.join(" y ") + ".** " : "Este mes no empieza nada nuevo. ") + (P.length ? "La siguiente: «" + P[0].corto + "», el " + fecha(P[0].desde) + "." : "No queda ninguna aprobada por llegar."));
+  }
+  R.addEventListener("input", () => { k = +R.value; justo = false; ve(); }); q(".ca-o").addEventListener("click", () => { k = kh; justo = true; ve(); });
+  q(".ca-a").addEventListener("click", () => { const t = justo ? hoy : fin(k), n = D.normas.find(x => dia(x.desde) > t); if (!n) return; const d = dia(n.desde); k = (d.getFullYear() - INI) * 12 + d.getMonth(); justo = false; ve(); }); ve();
+}
+export default { render({ model, el }) { const C = lee(model, []); carga(el, trae("datos/vivo/normas.json"), D => monta(D, C, el)); } };

@@ -18,6 +18,7 @@ export const ESTILOS = `
 .mv-dos{ display:grid; grid-template-columns:minmax(0,1.25fr) minmax(0,1fr); gap:12px; align-items:start; } .mv-dos.igual{ grid-template-columns:minmax(0,1fr) minmax(0,1fr); } @container (max-width:640px){ .mv-dos, .mv-dos.igual{ grid-template-columns:minmax(0,1fr); } }
 .mv-plano{ position:relative; width:100%; } .mv-plano svg{ display:block; width:100%; font:400 12.5px var(--texto); } .mv-plano .eje{ fill:var(--banda); } .mv-plano .raya{ stroke:#E6E6E6; stroke-width:1; } .mv-plano .nom{ fill:var(--sub); font-weight:700; }
 .mv-datos{ display:flex; flex-wrap:wrap; gap:6px 22px; padding:9px 12px; border-top:1px solid var(--fila); font-size:14px; color:var(--sub); } .mv-datos b{ font:600 16px var(--mono); color:var(--tinta); } .mv-datos b.vino{ color:var(--acento); }
+.mv-sello{ font-size:13.5px; color:var(--sub); } .mv-sello b{ color:var(--acento); } .mv a{ color:var(--acento); text-underline-offset:2px; }
 .mv:fullscreen{ overflow:auto; margin:0; border-radius:0; font-size:20px; padding:24px 32px; } .mv:fullscreen .mv-tit{ font-size:26px; }
 @media (prefers-reduced-motion:reduce){ .mv *{ transition:none !important; animation:none !important; } }
 `;
@@ -38,6 +39,11 @@ export const es = (x, d = 0) => (Math.abs(x) < .5 * 10 ** -d ? 0 : x).toLocaleSt
 export const sigma = z => 1 / (1 + Math.exp(-z)), acota = (x, a, b) => Math.max(a, Math.min(b, x));
 export const PROY = '<button type="button" class="mv-b mv-proy" title="Pantalla completa, para clase">Proyectar</button>';
 export const mando = (id, nombre, a, b, paso, v) => '<label>' + esc(nombre) + '<output data-s="' + id + '"></output><input type="range" data-m="' + id + '" min="' + a + '" max="' + b + '" step="' + paso + '" value="' + v + '"></label>';
+// Las fechas del cuaderno vivo (parte V): el libro sabe cuántos días tienen sus datos, y lo dice
+export const dia = f => new Date(f + "T00:00"), fecha = (d, o = { day: "numeric", month: "long", year: "numeric" }) => (typeof d === "string" ? dia(d) : d).toLocaleDateString("es-ES", o);
+export const dias = (f, hoy = new Date()) => Math.round((new Date(hoy.getFullYear(), hoy.getMonth(), hoy.getDate()) - dia(f)) / 864e5);
+export const sello = f => { const d = dias(f); return '<p class="mv-sello">Revisado el ' + fecha(f) + (d > 1 ? ", hace " + es(d) + " días" : "") + (d > 45 ? ". <b>Puede haber cambiado: mira la fuente</b>" : "") + ".</p>"; };
+export const fuente = f => '<a href="' + esc(f.u) + '" target="_blank" rel="noopener">' + esc(f.n) + "</a>";
 // Lo que el modelo no conoce: se le quita la tilde o, si no, se deja fuera. «abc» son las letras que conoce
 export const limpia = (abc, t, tope = 90) => { const S = new Set(abc); return [...String(t).normalize("NFC")].map(c => S.has(c) ? c : (c = c.normalize("NFD")[0], S.has(c) ? c : "")).join("").slice(0, tope); };
 export const ESPACIO = { " ": "␣", "\n": "¶" }, NOMBRE = { " ": "el espacio", "\n": "el párrafo nuevo" };

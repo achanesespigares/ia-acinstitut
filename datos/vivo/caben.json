@@ -1,0 +1,22 @@
+{
+ "fecha": "2026-12-25",
+ "dice": "b: cuántos números tiene, en miles de millones. act: cuántos usa para cada ficha, si no los usa todos.",
+ "fuentes": {
+  "google": {"n": "Google", "u": "https://ai.google.dev/gemma/docs/core"},
+  "liquid": {"n": "Liquid AI", "u": "https://huggingface.co/LiquidAI/LFM3-1.7B"},
+  "meta": {"n": "Meta", "u": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"},
+  "nano": {"n": "Mistral", "u": "https://docs.mistral.ai/models/mistral-5-nano"},
+  "flash": {"n": "Mistral", "u": "https://docs.mistral.ai/models/mistral-5-flash"},
+  "deepseek": {"n": "DeepSeek", "u": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"}
+ },
+ "modelos": [
+  {"n": "LFM3 1.7B", "b": 1.73, "f": "liquid"},
+  {"n": "Gemma 4 E2B", "b": 5.12, "f": "google"},
+  {"n": "Gemma 4 12B", "b": 11.96, "f": "google"},
+  {"n": "Muse Glimmer 1.5", "b": 29.78, "f": "meta"},
+  {"n": "Gemma 4 31B", "b": 31.27, "f": "google"},
+  {"n": "Mistral 5 Nano", "b": 95.2, "f": "nano", "act": 6.7},
+  {"n": "Mistral 5 Flash", "b": 422.1, "f": "flash", "act": 24.1},
+  {"n": "DeepSeek V4.1 Flash", "b": 763.2, "f": "deepseek"}
+ ]
+}

@@ -51,6 +51,12 @@ project:
         - file: capitulos/19-agentes.md
         - file: capitulos/20-ley.md
         - file: capitulos/21-aula.md
+    - title: Parte V · Cuaderno vivo
+      children:
+        - file: capitulos/22-modelos.md
+        - file: capitulos/23-herramientas.md
+        - file: capitulos/24-normas.md
+        - file: capitulos/25-cambios.md
 site:
   template: book-theme
   # Vuelta al hub (regla hub ↔ satélites de antonychanes.com), como en los otros libros de la colección.

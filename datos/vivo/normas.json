@@ -1,0 +1,20 @@
+{
+ "fecha": "2026-12-25",
+ "dice": "normas: desde es el primer día en que se aplica. propuestas: lo que ha salido en las noticias y no es una norma.",
+ "normas": [
+  {"corto": "Protección de datos", "desde": "2018-05-25", "donde": "UE", "que": "Los datos de una persona son suyos. Hace falta un motivo legal para usarlos, y contarle para qué.", "ley": "Reglamento 2016/679", "u": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/spa"},
+  {"corto": "Menores y sus datos", "desde": "2018-12-07", "donde": "España", "que": "Desde los 14 años, un menor puede dar permiso él mismo para usar sus datos. Antes, sus padres.", "ley": "Ley Orgánica 3/2018, artículo 7", "u": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a7"},
+  {"corto": "Lo prohibido", "desde": "2025-02-02", "donde": "UE", "que": "Puntuar a la gente por su conducta, engañar para hacer daño, deducir emociones en clase o en el trabajo…", "ley": "Reglamento 2024/1689, artículo 5", "u": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/spa"},
+  {"corto": "Los modelos grandes", "desde": "2025-08-02", "donde": "UE", "que": "Quien publica un modelo de uso general tiene que documentarlo y respetar los derechos de autor.", "ley": "Reglamento 2024/1689, artículo 53", "u": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/spa"},
+  {"corto": "Avisar", "desde": "2026-08-02", "donde": "UE", "que": "Que se sepa que hablas con una máquina, y que una imagen, una voz o un vídeo que parecen de verdad son artificiales.", "ley": "Reglamento 2024/1689, artículo 50", "u": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/spa"},
+  {"corto": "Más prohibido", "desde": "2026-12-02", "donde": "UE", "que": "Crear imágenes íntimas de alguien sin su permiso, y material de abuso de menores.", "ley": "Reglamento 2026/1744", "u": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/spa"},
+  {"corto": "La marca invisible", "desde": "2026-12-02", "donde": "UE", "que": "También los sistemas que ya estaban a la venta en agosto tienen que marcar lo que generan, de manera que un programa pueda detectarlo.", "ley": "Reglamento 2026/1744", "u": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/spa"},
+  {"corto": "Alto riesgo", "desde": "2027-12-02", "donde": "UE", "que": "Admitir alumnos, poner notas, vigilar exámenes, elegir a quién se contrata: datos de calidad, registro y una persona que supervise.", "ley": "Reglamento 2024/1689, anexo III", "u": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/spa"},
+  {"corto": "Alto riesgo en productos", "desde": "2028-08-02", "donde": "UE", "que": "Lo mismo, cuando la IA va dentro de un ascensor o de un juguete.", "ley": "Reglamento 2024/1689, anexo I", "u": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/spa"}
+ ],
+ "propuestas": [
+  {"corto": "Redes, asistentes y menores", "donde": "UE", "estado": "propuesta", "dia": "2026-09-17", "que": "Ninguna red social antes de los 13, cuenta vigilada a los 13 y 14, y cuenta propia desde los 15. Con reglas también para los asistentes que hablan con menores.", "ley": "Propuesta de la Comisión Europea (*KIDS Act*)", "u": "https://digital-strategy.ec.europa.eu/en/faqs/kids-act-explained"},
+  {"corto": "Ley española de IA", "donde": "España", "estado": "caducó", "dia": "2026-10-06", "que": "Iba a poner las multas y a decir quién vigila. Decayó al disolverse las Cortes.", "ley": "Proyecto de ley 121/000096", "u": "https://www.congreso.es/es/proyectos-de-ley?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=121%2F000096"},
+  {"corto": "16 años para dar permiso", "donde": "España", "estado": "caducó", "dia": "2026-10-06", "que": "Iba a subir de 14 a 16 la edad para dar permiso sobre tus datos. Decayó el mismo día. Siguen siendo 14.", "ley": "Proyecto de ley 121/000052", "u": "https://www.congreso.es/es/proyectos-de-ley?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=121%2F000052"}
+ ]
+}

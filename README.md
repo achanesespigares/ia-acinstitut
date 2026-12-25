@@ -2,7 +2,7 @@
 
 Libro de inteligencia artificial de la colección «Mirar y ver» (AC Institut): Jupyter Book 2 (motor MyST), dos rutas (base y «A fondo») y publicación en GitHub Pages, en <https://ia.antonychanes.com>.
 
-De momento, las partes I a IV (capítulos 1 a 21).
+Está entero: 25 capítulos en cinco partes. La V es un cuaderno vivo, y sus datos están en `datos/vivo/`.
 
 El modelo del libro es un transformer de 1 857 867 parámetros, entrenado letra a letra con el *Quijote* en unos 35 minutos y sin tarjeta gráfica. Funciona dentro del navegador del lector: baja 1,9 MB una vez y no envía nada a ningún sitio.
 
@@ -26,16 +26,19 @@ widgets/{recta,baja,neurona,capa,cifras,grado,curvas}.mjs   los modelos de la pa
 widgets/{fichas,flechas,mapa,mirada,atencion,capas,piezas,dedo,etapas}.mjs   los de la parte II
 widgets/{chat,clases,prefiere,premio,ventana,umbral,arena,suerte}.mjs   los de la parte III
 widgets/{descarta,pedido,documentos,agente,borra,coste,ley,practica,detector}.mjs   los de la parte IV
+widgets/{modelos,ciegas,vidas,elige,tabla,pesa,calendario,edad,diario}.mjs   los de la parte V (y ley.mjs, que también reparte titulares)
 widgets/base.mjs                  lo que comparten casi todos
 modelo/cifras.py                  las redes que leen cifras → datos/cifras.json
 modelo/memoria.py                 un modelo que memoriza 10.000 letras → datos/memoria.json
 datos/notas.json                  las 40 notas de los capítulos 18 y 19
 datos/precios.json                lo que cuesta un millón de fichas, con su fecha (capítulo 20): se revisa a mano
+datos/vivo/*.json                 lo que caduca de la parte V: modelos, retiradas, herramientas, lo que ocupan, normas y cambios. Con fecha y fuentes; se revisa a mano
 datos/pinguinos.json              342 pingüinos de la estación Palmer
 programas/                        los programas en Python que cita el texto
 herramientas/comprueba-motor.mjs  ¿da el navegador lo mismo que Python? También por dentro: cabezas, bloques y piezas
 herramientas/repartos.mjs         cómo corta unos ejemplos un modelo comercial → datos/repartos.json
 herramientas/cuenta-quijote.mjs   cuántas fichas tiene el Quijote
+herramientas/revisa.py            qué se ha quedado viejo, qué está a punto de llegar y qué enlaces se han roto
 herramientas/vista.py             una vista previa en una sola página
 comprobaciones/                   lo que afirman el texto y los solucionarios, calculado
 ```
