@@ -22,3 +22,9 @@ Si empiezas de cero: [cómo leer este libro](capitulos/00-como-leer.md). Si tien
 | **III · De modelo a asistente** | Por qué responde, qué recuerda y por qué se inventa cosas |
 | **IV · Usarla bien** | Pedir, dar documentos, agentes, privacidad e IA en el aula |
 | **V · Cuaderno vivo** | Modelos, herramientas y normas, con fecha. Se revisa cada mes |
+
+:::{note} Cómo citar este libro
+Chanes Espigares, A. (2026). *Mirar y ver · IA · cómo piensa un modelo* (versión 0.1.0). AC Institut. [https://doi.org/10.5281/zenodo.25640931](https://zenodo.org/records/25640931)
+
+Esa versión está guardada en Zenodo y no cambia. Para recomendar el libro, usa [https://doi.org/10.5281/zenodo.25640930](https://zenodo.org/records/25640930), que lleva siempre a la última.
+:::
